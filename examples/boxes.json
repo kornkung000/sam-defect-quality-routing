@@ -1,0 +1,38 @@
+[
+  {
+    "file": "clean_defect_mask.png",
+    "description": "Compact surface scratch aligned with prompt box (expected: low risk, AUTO-ACCEPT)",
+    "box": [
+      120,
+      140,
+      280,
+      260
+    ],
+    "conf": 0.92,
+    "stability": 0.96
+  },
+  {
+    "file": "bg_flood_mask.png",
+    "description": "Background flooding leaking outside prompt box despite high native confidence (expected: high risk, ROUTE TO HUMAN QC)",
+    "box": [
+      140,
+      140,
+      240,
+      240
+    ],
+    "conf": 0.84,
+    "stability": 0.91
+  },
+  {
+    "file": "fragmented_mask.png",
+    "description": "Fragmented grain noise with multiple disconnected components inside box (expected: high risk, ROUTE TO HUMAN QC)",
+    "box": [
+      80,
+      80,
+      320,
+      320
+    ],
+    "conf": 0.72,
+    "stability": 0.85
+  }
+]

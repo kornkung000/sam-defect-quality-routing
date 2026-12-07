@@ -1,0 +1,7 @@
+{
+  "model": "models/sam2.1_l.pt",
+  "params": 224446642,
+  "n_main": 2846,
+  "n_ksdd2": 356,
+  "seed": 2026
+}

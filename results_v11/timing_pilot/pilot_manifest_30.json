@@ -1,0 +1,212 @@
+[
+  {
+    "id": "mvtec_bottle_contamination_017",
+    "suite": "MVTec_AD",
+    "category": "bottle",
+    "image_path": "industrial_benchmark/mvtec_ad_full/bottle/test/contamination/017.png",
+    "mask_path": "industrial_benchmark/mvtec_ad_full/bottle/ground_truth/contamination/017_mask.png"
+  },
+  {
+    "id": "mvtec_metal_nut_flip_002",
+    "suite": "MVTec_AD",
+    "category": "metal_nut",
+    "image_path": "industrial_benchmark/mvtec_ad_full/metal_nut/test/flip/002.png",
+    "mask_path": "industrial_benchmark/mvtec_ad_full/metal_nut/ground_truth/flip/002_mask.png"
+  },
+  {
+    "id": "mvtec_toothbrush_defective_025",
+    "suite": "MVTec_AD",
+    "category": "toothbrush",
+    "image_path": "industrial_benchmark/mvtec_ad_full/toothbrush/test/defective/025.png",
+    "mask_path": "industrial_benchmark/mvtec_ad_full/toothbrush/ground_truth/defective/025_mask.png"
+  },
+  {
+    "id": "mvtec_screw_thread_side_015",
+    "suite": "MVTec_AD",
+    "category": "screw",
+    "image_path": "industrial_benchmark/mvtec_ad_full/screw/test/thread_side/015.png",
+    "mask_path": "industrial_benchmark/mvtec_ad_full/screw/ground_truth/thread_side/015_mask.png"
+  },
+  {
+    "id": "mvtec_pill_crack_013",
+    "suite": "MVTec_AD",
+    "category": "pill",
+    "image_path": "industrial_benchmark/mvtec_ad_full/pill/test/crack/013.png",
+    "mask_path": "industrial_benchmark/mvtec_ad_full/pill/ground_truth/crack/013_mask.png"
+  },
+  {
+    "id": "mvtec_grid_thread_001",
+    "suite": "MVTec_AD",
+    "category": "grid",
+    "image_path": "industrial_benchmark/mvtec_ad_full/grid/test/thread/001.png",
+    "mask_path": "industrial_benchmark/mvtec_ad_full/grid/ground_truth/thread/001_mask.png"
+  },
+  {
+    "id": "mvtec_wood_liquid_009",
+    "suite": "MVTec_AD",
+    "category": "wood",
+    "image_path": "industrial_benchmark/mvtec_ad_full/wood/test/liquid/009.png",
+    "mask_path": "industrial_benchmark/mvtec_ad_full/wood/ground_truth/liquid/009_mask.png"
+  },
+  {
+    "id": "mvtec_tile_gray_stroke_012",
+    "suite": "MVTec_AD",
+    "category": "tile",
+    "image_path": "industrial_benchmark/mvtec_ad_full/tile/test/gray_stroke/012.png",
+    "mask_path": "industrial_benchmark/mvtec_ad_full/tile/ground_truth/gray_stroke/012_mask.png"
+  },
+  {
+    "id": "mvtec_hazelnut_cut_009",
+    "suite": "MVTec_AD",
+    "category": "hazelnut",
+    "image_path": "industrial_benchmark/mvtec_ad_full/hazelnut/test/cut/009.png",
+    "mask_path": "industrial_benchmark/mvtec_ad_full/hazelnut/ground_truth/cut/009_mask.png"
+  },
+  {
+    "id": "mvtec_zipper_split_teeth_004",
+    "suite": "MVTec_AD",
+    "category": "zipper",
+    "image_path": "industrial_benchmark/mvtec_ad_full/zipper/test/split_teeth/004.png",
+    "mask_path": "industrial_benchmark/mvtec_ad_full/zipper/ground_truth/split_teeth/004_mask.png"
+  },
+  {
+    "id": "visa_pcb2_036",
+    "suite": "VisA",
+    "category": "pcb2",
+    "image_path": "industrial_benchmark/visa_raw/VisA/pcb2/Data/Images/Anomaly/036.JPG",
+    "mask_path": "industrial_benchmark/visa_raw/VisA/pcb2/Data/Masks/Anomaly/036.png"
+  },
+  {
+    "id": "visa_pcb4_045",
+    "suite": "VisA",
+    "category": "pcb4",
+    "image_path": "industrial_benchmark/visa_raw/VisA/pcb4/Data/Images/Anomaly/045.JPG",
+    "mask_path": "industrial_benchmark/visa_raw/VisA/pcb4/Data/Masks/Anomaly/045.png"
+  },
+  {
+    "id": "visa_cashew_022",
+    "suite": "VisA",
+    "category": "cashew",
+    "image_path": "industrial_benchmark/visa_raw/VisA/cashew/Data/Images/Anomaly/022.JPG",
+    "mask_path": "industrial_benchmark/visa_raw/VisA/cashew/Data/Masks/Anomaly/022.png"
+  },
+  {
+    "id": "visa_pipe_fryum_086",
+    "suite": "VisA",
+    "category": "pipe_fryum",
+    "image_path": "industrial_benchmark/visa_raw/VisA/pipe_fryum/Data/Images/Anomaly/086.JPG",
+    "mask_path": "industrial_benchmark/visa_raw/VisA/pipe_fryum/Data/Masks/Anomaly/086.png"
+  },
+  {
+    "id": "visa_candle_076",
+    "suite": "VisA",
+    "category": "candle",
+    "image_path": "industrial_benchmark/visa_raw/VisA/candle/Data/Images/Anomaly/076.JPG",
+    "mask_path": "industrial_benchmark/visa_raw/VisA/candle/Data/Masks/Anomaly/076.png"
+  },
+  {
+    "id": "visa_pcb3_026",
+    "suite": "VisA",
+    "category": "pcb3",
+    "image_path": "industrial_benchmark/visa_raw/VisA/pcb3/Data/Images/Anomaly/026.JPG",
+    "mask_path": "industrial_benchmark/visa_raw/VisA/pcb3/Data/Masks/Anomaly/026.png"
+  },
+  {
+    "id": "visa_capsules_046",
+    "suite": "VisA",
+    "category": "capsules",
+    "image_path": "industrial_benchmark/visa_raw/VisA/capsules/Data/Images/Anomaly/046.JPG",
+    "mask_path": "industrial_benchmark/visa_raw/VisA/capsules/Data/Masks/Anomaly/046.png"
+  },
+  {
+    "id": "visa_macaroni1_064",
+    "suite": "VisA",
+    "category": "macaroni1",
+    "image_path": "industrial_benchmark/visa_raw/VisA/macaroni1/Data/Images/Anomaly/064.JPG",
+    "mask_path": "industrial_benchmark/visa_raw/VisA/macaroni1/Data/Masks/Anomaly/064.png"
+  },
+  {
+    "id": "visa_fryum_026",
+    "suite": "VisA",
+    "category": "fryum",
+    "image_path": "industrial_benchmark/visa_raw/VisA/fryum/Data/Images/Anomaly/026.JPG",
+    "mask_path": "industrial_benchmark/visa_raw/VisA/fryum/Data/Masks/Anomaly/026.png"
+  },
+  {
+    "id": "visa_chewinggum_076",
+    "suite": "VisA",
+    "category": "chewinggum",
+    "image_path": "industrial_benchmark/visa_raw/VisA/chewinggum/Data/Images/Anomaly/076.JPG",
+    "mask_path": "industrial_benchmark/visa_raw/VisA/chewinggum/Data/Masks/Anomaly/076.png"
+  },
+  {
+    "id": "mt_MT_Break_exp5_num_284552",
+    "suite": "Magnetic_Tile",
+    "category": "MT_Break",
+    "image_path": "industrial_benchmark/magnetic_tile_raw/Magnetic-tile-defect-datasets.-master/MT_Break/Imgs/exp5_num_284552.jpg",
+    "mask_path": "industrial_benchmark/magnetic_tile_raw/Magnetic-tile-defect-datasets.-master/MT_Break/Imgs/exp5_num_284552.png"
+  },
+  {
+    "id": "mt_MT_Crack_exp4_num_88149",
+    "suite": "Magnetic_Tile",
+    "category": "MT_Crack",
+    "image_path": "industrial_benchmark/magnetic_tile_raw/Magnetic-tile-defect-datasets.-master/MT_Crack/Imgs/exp4_num_88149.jpg",
+    "mask_path": "industrial_benchmark/magnetic_tile_raw/Magnetic-tile-defect-datasets.-master/MT_Crack/Imgs/exp4_num_88149.png"
+  },
+  {
+    "id": "mt_MT_Uneven_exp0_num_461",
+    "suite": "Magnetic_Tile",
+    "category": "MT_Uneven",
+    "image_path": "industrial_benchmark/magnetic_tile_raw/Magnetic-tile-defect-datasets.-master/MT_Uneven/Imgs/exp0_num_461.jpg",
+    "mask_path": "industrial_benchmark/magnetic_tile_raw/Magnetic-tile-defect-datasets.-master/MT_Uneven/Imgs/exp0_num_461.png"
+  },
+  {
+    "id": "mt_MT_Blowhole_exp1_num_54246",
+    "suite": "Magnetic_Tile",
+    "category": "MT_Blowhole",
+    "image_path": "industrial_benchmark/magnetic_tile_raw/Magnetic-tile-defect-datasets.-master/MT_Blowhole/Imgs/exp1_num_54246.jpg",
+    "mask_path": "industrial_benchmark/magnetic_tile_raw/Magnetic-tile-defect-datasets.-master/MT_Blowhole/Imgs/exp1_num_54246.png"
+  },
+  {
+    "id": "mt_MT_Fray_exp5_num_20449",
+    "suite": "Magnetic_Tile",
+    "category": "MT_Fray",
+    "image_path": "industrial_benchmark/magnetic_tile_raw/Magnetic-tile-defect-datasets.-master/MT_Fray/Imgs/exp5_num_20449.jpg",
+    "mask_path": "industrial_benchmark/magnetic_tile_raw/Magnetic-tile-defect-datasets.-master/MT_Fray/Imgs/exp5_num_20449.png"
+  },
+  {
+    "id": "ksdd2_train_12317",
+    "suite": "KSDD2",
+    "category": "commutator",
+    "image_path": "industrial_benchmark/ksdd2_raw/extracted/train/12317.png",
+    "mask_path": "industrial_benchmark/ksdd2_raw/extracted/train/12317_GT.png"
+  },
+  {
+    "id": "ksdd2_test_20392",
+    "suite": "KSDD2",
+    "category": "commutator",
+    "image_path": "industrial_benchmark/ksdd2_raw/extracted/test/20392.png",
+    "mask_path": "industrial_benchmark/ksdd2_raw/extracted/test/20392_GT.png"
+  },
+  {
+    "id": "ksdd2_train_11025",
+    "suite": "KSDD2",
+    "category": "commutator",
+    "image_path": "industrial_benchmark/ksdd2_raw/extracted/train/11025.png",
+    "mask_path": "industrial_benchmark/ksdd2_raw/extracted/train/11025_GT.png"
+  },
+  {
+    "id": "ksdd2_train_11969",
+    "suite": "KSDD2",
+    "category": "commutator",
+    "image_path": "industrial_benchmark/ksdd2_raw/extracted/train/11969.png",
+    "mask_path": "industrial_benchmark/ksdd2_raw/extracted/train/11969_GT.png"
+  },
+  {
+    "id": "ksdd2_train_12141",
+    "suite": "KSDD2",
+    "category": "commutator",
+    "image_path": "industrial_benchmark/ksdd2_raw/extracted/train/12141.png",
+    "mask_path": "industrial_benchmark/ksdd2_raw/extracted/train/12141_GT.png"
+  }
+]

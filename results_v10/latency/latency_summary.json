@@ -1,0 +1,353 @@
+{
+  "protocol": "single process; torch.cuda.synchronize() around every component; ImageCache & image encoding once per job; ms_region = job_time / n_regions",
+  "solidity_method": "exact_discrete_raster_convex_hull",
+  "jobs": 384,
+  "regions": 504,
+  "estimator_ms_per_region": {
+    "T1L": 7.148450007662177,
+    "T1F": 5.888649960979819,
+    "T2L": 4.895549966022372,
+    "T3L": 5.142049980349839
+  },
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "mask_area_px": {
+    "sam_median": 6929.5,
+    "hq_median": 3428.0,
+    "sam_mean": 36872.625,
+    "hq_mean": 32234.045634920636
+  },
+  "by_suite": {
+    "all": {
+      "jobs": 384,
+      "configs": {
+        "sam_box": {
+          "median_ms_image": 60.777049977332354,
+          "mean_ms_image": 64.42950234092375,
+          "median_ms_region": 55.87034998461604,
+          "mean_ms_region": 49.0891446407038
+        },
+        "sam_click": {
+          "median_ms_image": 60.3906000033021,
+          "mean_ms_image": 64.01922968689178,
+          "median_ms_region": 55.135699978563935,
+          "mean_ms_region": 48.776555951917544
+        },
+        "samL_box": {
+          "median_ms_image": 197.38515000790358,
+          "mean_ms_image": 204.26809245176023,
+          "median_ms_region": 189.10120002692565,
+          "mean_ms_region": 155.63283234419825
+        },
+        "hq_box": {
+          "median_ms_image": 160.8532999525778,
+          "mean_ms_image": 163.31389088797246,
+          "median_ms_region": 151.83624997735023,
+          "mean_ms_region": 124.42963115274092
+        },
+        "lite": {
+          "median_ms_image": 162.4376999679953,
+          "mean_ms_image": 200.5941953166257,
+          "median_ms_region": 114.36290002893656,
+          "mean_ms_region": 152.83367262219102
+        },
+        "sam_T1L": {
+          "median_ms_image": 91.5150999207981,
+          "mean_ms_image": 98.12095235217082,
+          "median_ms_region": 73.59350007027388,
+          "mean_ms_region": 74.75882083974919
+        },
+        "sam_T1F": {
+          "median_ms_image": 281.4792499993928,
+          "mean_ms_image": 308.7532202586469,
+          "median_ms_region": 244.2627832836782,
+          "mean_ms_region": 235.24054876849286
+        },
+        "sam_T2L": {
+          "median_ms_image": 163.74554991489276,
+          "mean_ms_image": 187.13643751137474,
+          "median_ms_region": 141.16516666642082,
+          "mean_ms_region": 142.5801428658093
+        },
+        "sam_T3L": {
+          "median_ms_image": 344.6768998983316,
+          "mean_ms_image": 375.9246367386974,
+          "median_ms_region": 287.3226751398761,
+          "mean_ms_region": 286.4187708485313
+        },
+        "hq_T1L": {
+          "median_ms_image": 183.40635008644313,
+          "mean_ms_image": 190.1873268310131,
+          "median_ms_region": 162.8865500097163,
+          "mean_ms_region": 144.90462996648617
+        },
+        "hq_T1F": {
+          "median_ms_image": 322.3817499820143,
+          "mean_ms_image": 345.5329397890334,
+          "median_ms_region": 263.9316999120638,
+          "mean_ms_region": 263.2631922202159
+        },
+        "hq_T2L": {
+          "median_ms_image": 248.57649998739362,
+          "mean_ms_image": 272.4587450681308,
+          "median_ms_region": 214.4153500557877,
+          "mean_ms_region": 207.58761529000438
+        },
+        "hq_T3L": {
+          "median_ms_image": 330.5741499061696,
+          "mean_ms_image": 360.6465177260058,
+          "median_ms_region": 284.9090996896848,
+          "mean_ms_region": 274.77829921981396
+        }
+      }
+    },
+    "MVTec_AD": {
+      "jobs": 180,
+      "configs": {
+        "sam_box": {
+          "median_ms_image": 59.424699924420565,
+          "mean_ms_image": 63.240540550840606,
+          "median_ms_region": 54.197049990762025,
+          "mean_ms_region": 45.900392335287535
+        },
+        "sam_click": {
+          "median_ms_image": 59.24199998844415,
+          "mean_ms_image": 62.69294722135075,
+          "median_ms_region": 53.65684995194897,
+          "mean_ms_region": 45.502945563883614
+        },
+        "samL_box": {
+          "median_ms_image": 196.1740999831818,
+          "mean_ms_image": 201.63502611814894,
+          "median_ms_region": 185.32680004136637,
+          "mean_ms_region": 146.34800282768876
+        },
+        "hq_box": {
+          "median_ms_image": 158.33870007190853,
+          "mean_ms_image": 159.17397500339172,
+          "median_ms_region": 150.81279998412356,
+          "mean_ms_region": 115.5294979863327
+        },
+        "lite": {
+          "median_ms_image": 199.13910003378987,
+          "mean_ms_image": 257.68871611993137,
+          "median_ms_region": 134.76420003765574,
+          "mean_ms_region": 187.03213266769214
+        },
+        "sam_T1L": {
+          "median_ms_image": 82.46770000550896,
+          "mean_ms_image": 95.12975723029942,
+          "median_ms_region": 72.51920003909618,
+          "mean_ms_region": 69.04579153812055
+        },
+        "sam_T1F": {
+          "median_ms_image": 257.6272499281913,
+          "mean_ms_image": 316.71693771883537,
+          "median_ms_region": 235.1495665498078,
+          "mean_ms_region": 229.87519673141276
+        },
+        "sam_T2L": {
+          "median_ms_image": 146.2377001880668,
+          "mean_ms_image": 183.53241445147432,
+          "median_ms_region": 133.9787751203403,
+          "mean_ms_region": 133.2090104889733
+        },
+        "sam_T3L": {
+          "median_ms_image": 322.3636500770226,
+          "mean_ms_image": 368.9458539049762,
+          "median_ms_region": 299.48420013533905,
+          "mean_ms_region": 267.78328106006336
+        },
+        "hq_T1L": {
+          "median_ms_image": 177.7639500796795,
+          "mean_ms_image": 186.2338955649951,
+          "median_ms_region": 169.26885000430048,
+          "mean_ms_region": 135.16976291007708
+        },
+        "hq_T1F": {
+          "median_ms_image": 298.97454992169514,
+          "mean_ms_image": 342.58716105444665,
+          "median_ms_region": 246.57524994108826,
+          "mean_ms_region": 248.65197173306612
+        },
+        "hq_T2L": {
+          "median_ms_image": 241.56455002957955,
+          "mean_ms_image": 269.8436916818739,
+          "median_ms_region": 212.18910010065883,
+          "mean_ms_region": 195.85429234974717
+        },
+        "hq_T3L": {
+          "median_ms_image": 314.89925022469833,
+          "mean_ms_image": 356.1283094620901,
+          "median_ms_region": 283.72020000824705,
+          "mean_ms_region": 258.48022460958157
+        }
+      }
+    },
+    "Magnetic_Tile": {
+      "jobs": 60,
+      "configs": {
+        "sam_box": {
+          "median_ms_image": 58.10685001779348,
+          "mean_ms_image": 60.79238331876695,
+          "median_ms_region": 56.398649991024286,
+          "mean_ms_region": 53.64033822244143
+        },
+        "sam_click": {
+          "median_ms_image": 57.71565006580204,
+          "mean_ms_image": 59.804189981271826,
+          "median_ms_region": 56.57985003199428,
+          "mean_ms_region": 52.76840292465161
+        },
+        "samL_box": {
+          "median_ms_image": 195.39905001875013,
+          "mean_ms_image": 197.25231667398475,
+          "median_ms_region": 192.9853000328876,
+          "mean_ms_region": 174.046161771163
+        },
+        "hq_box": {
+          "median_ms_image": 152.88960002362728,
+          "mean_ms_image": 154.94281500189877,
+          "median_ms_region": 151.7300499835983,
+          "mean_ms_region": 136.71424853108715
+        },
+        "lite": {
+          "median_ms_image": 96.65885003050789,
+          "mean_ms_image": 135.15508165971065,
+          "median_ms_region": 83.40632496401668,
+          "mean_ms_region": 119.25448381739176
+        },
+        "sam_T1L": {
+          "median_ms_image": 67.08955008070916,
+          "mean_ms_image": 70.6534366569637,
+          "median_ms_region": 65.4041501111351,
+          "mean_ms_region": 62.341267638497385
+        },
+        "sam_T1F": {
+          "median_ms_image": 85.8107500243932,
+          "mean_ms_image": 86.41746661742218,
+          "median_ms_region": 76.93000009749085,
+          "mean_ms_region": 76.25070583890192
+        },
+        "sam_T2L": {
+          "median_ms_image": 113.82899980526417,
+          "mean_ms_image": 127.03562833485194,
+          "median_ms_region": 111.68430003453977,
+          "mean_ms_region": 112.0902602954576
+        },
+        "sam_T3L": {
+          "median_ms_image": 280.9040501015261,
+          "mean_ms_image": 297.83159333552857,
+          "median_ms_region": 278.1607000506483,
+          "mean_ms_region": 262.7925823548781
+        },
+        "hq_T1L": {
+          "median_ms_image": 161.78064997075126,
+          "mean_ms_image": 164.63856167392805,
+          "median_ms_region": 160.4199999710545,
+          "mean_ms_region": 145.26931912405416
+        },
+        "hq_T1F": {
+          "median_ms_image": 182.33084998792037,
+          "mean_ms_image": 180.17372162430547,
+          "median_ms_region": 170.21404998376966,
+          "mean_ms_region": 158.97681319791658
+        },
+        "hq_T2L": {
+          "median_ms_image": 214.71479983301833,
+          "mean_ms_image": 221.60017666756175,
+          "median_ms_region": 211.00360003765672,
+          "mean_ms_region": 195.5295676478486
+        },
+        "hq_T3L": {
+          "median_ms_image": 284.7875498700887,
+          "mean_ms_image": 296.97309830614057,
+          "median_ms_region": 280.19750013481826,
+          "mean_ms_region": 262.03508674071225
+        }
+      }
+    },
+    "VisA": {
+      "jobs": 144,
+      "configs": {
+        "sam_box": {
+          "median_ms_image": 64.81435004388914,
+          "mean_ms_image": 67.43117083775967,
+          "median_ms_region": 57.941150036640465,
+          "mean_ms_region": 51.649407450198886
+        },
+        "sam_click": {
+          "median_ms_image": 64.32184996083379,
+          "mean_ms_image": 67.43334931282637,
+          "median_ms_region": 57.040699932258576,
+          "mean_ms_region": 51.65107606939892
+        },
+        "samL_box": {
+          "median_ms_image": 201.6604000236839,
+          "mean_ms_image": 210.48266527618074,
+          "median_ms_region": 192.0513499644585,
+          "mean_ms_region": 161.22076489239376
+        },
+        "hq_box": {
+          "median_ms_image": 167.67124994657934,
+          "mean_ms_image": 171.97673402956246,
+          "median_ms_region": 159.27230002125725,
+          "mean_ms_region": 131.72686010774999
+        },
+        "lite": {
+          "median_ms_image": 97.23399998620152,
+          "mean_ms_image": 156.49234166954153,
+          "median_ms_region": 94.6134249388706,
+          "mean_ms_region": 119.86647447028713
+        },
+        "sam_T1L": {
+          "median_ms_image": 101.01905005285516,
+          "mean_ms_image": 113.30474446084635,
+          "median_ms_region": 92.50944992527366,
+          "mean_ms_region": 86.7866127785206
+        },
+        "sam_T1F": {
+          "median_ms_image": 328.0153999803588,
+          "mean_ms_image": 391.4384707839215,
+          "median_ms_region": 296.9203999382444,
+          "mean_ms_region": 299.82521166428035
+        },
+        "sam_T2L": {
+          "median_ms_image": 182.964300038293,
+          "mean_ms_image": 216.6834701598014,
+          "median_ms_region": 164.3640500260517,
+          "mean_ms_region": 165.97031756920958
+        },
+        "sam_T3L": {
+          "median_ms_image": 378.22365009924397,
+          "mean_ms_image": 417.1868833655026,
+          "median_ms_region": 343.0321499472484,
+          "mean_ms_region": 319.5474000246403
+        },
+        "hq_T1L": {
+          "median_ms_image": 194.99759993050247,
+          "mean_ms_image": 205.77443472898773,
+          "median_ms_region": 183.5800000699237,
+          "mean_ms_region": 157.61446064347996
+        },
+        "hq_T1F": {
+          "median_ms_image": 378.34895006380975,
+          "mean_ms_image": 418.11483744257,
+          "median_ms_region": 330.6025498895906,
+          "mean_ms_region": 320.25817336026637
+        },
+        "hq_T2L": {
+          "median_ms_image": 268.92880006926134,
+          "mean_ms_image": 296.9186319678556,
+          "median_ms_region": 246.28275010036305,
+          "mean_ms_region": 227.42703725197453
+        },
+        "hq_T3L": {
+          "median_ms_image": 356.26490000868216,
+          "mean_ms_image": 392.8248694808442,
+          "median_ms_region": 327.2380000562407,
+          "mean_ms_region": 300.8871340704339
+        }
+      }
+    }
+  }
+}

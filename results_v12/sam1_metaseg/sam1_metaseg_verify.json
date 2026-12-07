@@ -1,0 +1,10 @@
+{
+  "main_rows": 14948,
+  "ksdd2_rows": 1536,
+  "hq_iou_full_maxabs_main": 5.000000000143778e-07,
+  "hq_iou_full_maxabs_ksdd2": 5.000000000143778e-07,
+  "sam1_main_erroneous": 0.48394434037998396,
+  "hq_main_erroneous": 0.475983409151726,
+  "sam1_ksdd2_erroneous": 0.24674479166666666,
+  "hq_ksdd2_erroneous": 0.3509114583333333
+}

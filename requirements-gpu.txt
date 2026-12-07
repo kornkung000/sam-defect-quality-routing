@@ -1,0 +1,8 @@
+# Optional GPU dependencies only needed if re-running raw foundation-model inference
+# or YOLO11n-seg training on downloaded benchmark images (see DATA_SETUP.md).
+-r requirements.txt
+torch>=2.2.0
+torchvision>=0.17.0
+ultralytics>=8.3.0
+segment-anything-hq>=0.3
+timm>=0.9.0
