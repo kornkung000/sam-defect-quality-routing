@@ -1,7 +1,7 @@
 # RESULTS_SUMMARY.md — V17 experiments
 
 **Status (2026-12-25 02:30).** Step 0, A, B1, B2, C and D are complete (sections 1.1–1.8). B3 (SAM 3) was not run: it
-needs the user's Hugging Face login and is optional; E is dropped. Every number below is copied from
+needs the authors' Hugging Face login and is optional; E is dropped. Every number below is copied from
 the file named next to it. Plan and deviation log: `results_v17/ANALYSIS_PLAN.md`.
 
 Verdict column: **supports**, **contradicts**, or **changes** (the conclusion stays, a printed number or label changes).
@@ -262,12 +262,12 @@ not dropped.
 | Exp. | What | State on 2026-12-22 | Output folder |
 |---|---|---|---|
 | A | Sections 4.7–4.8 on 5 new splits × 3 training seeds, both models | **done** 2026-12-24 07:57 (240/240 runs + cross-fit; stopped 2026-12-23 11:44 at split 105 run 30 and resumed 2026-12-24 05:59 without re-running finished runs); results in 1.3 | `results_v17/A/` (logs `run_all.log`, `run_resume.log`) |
-| B1 | Quality network (crop + mask → IoU), same folds as T1-L | **done** 2026-12-24 20:04 (export 09:18; stopped by the user 10:08 and resumed 19:58, finished settings skipped); results in 1.5 | `results_v17/B/b1_masks/`, `b1_qnet/` |
+| B1 | Quality network (crop + mask → IoU), same folds as T1-L | **done** 2026-12-24 20:04 (export 09:18; stopped by the authors 10:08 and resumed 19:58, finished settings skipped); results in 1.5 | `results_v17/B/b1_masks/`, `b1_qnet/` |
 | B2 | EvanySeg zero-shot (ViT-B; ResNet-101 secondary) | **done** 2026-12-25 01:17 (EvanySeg networks on the CPU after three machine resets with them on the GPU; deviation log 2026-12-24); results in 1.7 | `results_v17/B/b2_evanyseg/` |
-| B3 | SAM 3 box prompt + routers transferred to SAM 3 | script ready, selftest passed (SAM 2.1-S through the B3 code reproduces the stored rows, diff 0); queued after D; **needs the user's Hugging Face login** for the gated `sam3.pt`. Optional for this submission | `results_v17/B/b3_sam3/` |
+| B3 | SAM 3 box prompt + routers transferred to SAM 3 | script ready, selftest passed (SAM 2.1-S through the B3 code reproduces the stored rows, diff 0); queued after D; **needs the authors' Hugging Face login** for the gated `sam3.pt`. Optional for this submission | `results_v17/B/b3_sam3/` |
 | C | Detector boxes: combiner chosen from cross-fitted seed boxes; all / hit / false boxes; Table 12 | **done** 2026-12-24; results in 1.4 | `results_v17/C/` |
 | D | MPDD + MVTec AD 2, locked routers, one-shot test, recalibration n = 10/20/50 | **done** 2026-12-25 01:52, run once with the lock (MPDD 282, MVTec AD 2 test_public 705 defect images, 0 missing masks); results in 1.8 | `results_v17/D_lock/`, `results_v17/D/` |
-| E | Inspector study | **dropped from this submission (user decision, 2026-12-23).** Tool, protocol, KMITL ethics drafts and analysis script are kept for a later study; no participant data exists | `results_v17/E_human_study/` |
+| E | Inspector study | **dropped from this submission (authors' decision, 2026-12-23).** Tool, protocol, KMITL ethics drafts and analysis script are kept for a later study; no participant data exists | `results_v17/E_human_study/` |
 
 ### 3.1 Pipeline checks done before the runs (these are code checks, not results)
 
