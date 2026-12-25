@@ -1,0 +1,226 @@
+{
+ "chosen_vs_t1l": [
+  {
+   "model": "hq",
+   "ok_share": "0%",
+   "chosen_per_split": {
+    "101": "c2",
+    "102": "c2",
+    "103": "c2",
+    "104": "c2",
+    "105": "c1"
+   },
+   "chosen_minus_T1L_recall30": {
+    "101": 0.0402,
+    "102": 0.0051,
+    "103": 0.0205,
+    "104": 0.0178,
+    "105": 0.0
+   },
+   "mean": 0.016725753764941863,
+   "n_splits_chosen_better": 4
+  },
+  {
+   "model": "hq",
+   "ok_share": "50%",
+   "chosen_per_split": {
+    "101": "c2",
+    "102": "c2",
+    "103": "c2",
+    "104": "c2",
+    "105": "c1"
+   },
+   "chosen_minus_T1L_recall30": {
+    "101": 0.0262,
+    "102": 0.0159,
+    "103": 0.0097,
+    "104": 0.0086,
+    "105": 0.0035
+   },
+   "mean": 0.012771454339184817,
+   "n_splits_chosen_better": 5
+  },
+  {
+   "model": "hq",
+   "ok_share": "66.7%",
+   "chosen_per_split": {
+    "101": "c2",
+    "102": "c2",
+    "103": "c2",
+    "104": "c2",
+    "105": "c1"
+   },
+   "chosen_minus_T1L_recall30": {
+    "101": 0.0148,
+    "102": 0.0121,
+    "103": 0.0,
+    "104": 0.0104,
+    "105": -0.0055
+   },
+   "mean": 0.006365961158693145,
+   "n_splits_chosen_better": 3
+  },
+  {
+   "model": "hq",
+   "ok_share": "77.4%",
+   "chosen_per_split": {
+    "101": "c2",
+    "102": "c2",
+    "103": "c2",
+    "104": "c2",
+    "105": "c1"
+   },
+   "chosen_minus_T1L_recall30": {
+    "101": 0.0056,
+    "102": 0.0071,
+    "103": 0.0,
+    "104": 0.0061,
+    "105": -0.0021
+   },
+   "mean": 0.003329033451968488,
+   "n_splits_chosen_better": 3
+  },
+  {
+   "model": "sam",
+   "ok_share": "0%",
+   "chosen_per_split": {
+    "101": "c1",
+    "102": "c1",
+    "103": "c1",
+    "104": "c1",
+    "105": "c1"
+   },
+   "chosen_minus_T1L_recall30": {
+    "101": -0.0085,
+    "102": 0.018,
+    "103": -0.0095,
+    "104": 0.0075,
+    "105": -0.0042
+   },
+   "mean": 0.0006583448390016678,
+   "n_splits_chosen_better": 2
+  },
+  {
+   "model": "sam",
+   "ok_share": "50%",
+   "chosen_per_split": {
+    "101": "c1",
+    "102": "c1",
+    "103": "c1",
+    "104": "c1",
+    "105": "c1"
+   },
+   "chosen_minus_T1L_recall30": {
+    "101": -0.0059,
+    "102": 0.0117,
+    "103": 0.0,
+    "104": 0.0103,
+    "105": 0.0061
+   },
+   "mean": 0.004449367327620135,
+   "n_splits_chosen_better": 3
+  },
+  {
+   "model": "sam",
+   "ok_share": "66.7%",
+   "chosen_per_split": {
+    "101": "c1",
+    "102": "c1",
+    "103": "c1",
+    "104": "c1",
+    "105": "c1"
+   },
+   "chosen_minus_T1L_recall30": {
+    "101": -0.0045,
+    "102": 0.0046,
+    "103": 0.0,
+    "104": 0.0077,
+    "105": 0.005
+   },
+   "mean": 0.0025288785903837875,
+   "n_splits_chosen_better": 3
+  },
+  {
+   "model": "sam",
+   "ok_share": "77.4%",
+   "chosen_per_split": {
+    "101": "c1",
+    "102": "c1",
+    "103": "c1",
+    "104": "c1",
+    "105": "c1"
+   },
+   "chosen_minus_T1L_recall30": {
+    "101": 0.0,
+    "102": 0.0034,
+    "103": 0.0024,
+    "104": 0.0072,
+    "105": 0.0
+   },
+   "mean": 0.002584527981744522,
+   "n_splits_chosen_better": 3
+  }
+ ],
+ "exploratory": {
+  "label": "exploratory",
+  "n_cells": 20,
+  "best_signal_counts": {
+   "T1L": 7,
+   "c2": 5,
+   "detconf": 2,
+   "c1": 2,
+   "native": 2,
+   "c4": 1,
+   "stability": 1
+  },
+  "best_signal_by_model_dataset": {
+   "hq/MVTec_AD": {
+    "detconf": 1,
+    "c2": 1,
+    "T1L": 1,
+    "stability": 1,
+    "native": 1
+   },
+   "hq/Magnetic_Tile": {
+    "c2": 2,
+    "c1": 1,
+    "T1L": 1,
+    "c4": 1
+   },
+   "sam/MVTec_AD": {
+    "T1L": 3,
+    "detconf": 1,
+    "c2": 1
+   },
+   "sam/Magnetic_Tile": {
+    "T1L": 2,
+    "c1": 1,
+    "c2": 1,
+    "native": 1
+   }
+  },
+  "spearman_t1l_minus_best_alt": {
+   "pre_false_box_share_seed": {
+    "rho": 0.10707946332519354,
+    "p_uncorrected": 0.6531898191045552,
+    "n": 20
+   },
+   "pre_mean_native": {
+    "rho": -0.2384973911865916,
+    "p_uncorrected": 0.31123928561580455,
+    "n": 20
+   },
+   "pre_mean_det_conf": {
+    "rho": 0.19580244722321102,
+    "p_uncorrected": 0.40805261707134655,
+    "n": 20
+   }
+  },
+  "mean_t1l_minus_best_alt_by_model_dataset": {
+   "hq/MVTec_AD": -0.03575217853855624,
+   "hq/Magnetic_Tile": -0.02570812886630618,
+   "sam/MVTec_AD": -0.014249999999999995,
+   "sam/Magnetic_Tile": -0.008543488620920326
+  }
+ }
+}

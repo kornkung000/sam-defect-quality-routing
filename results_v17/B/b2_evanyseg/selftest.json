@@ -1,0 +1,14 @@
+{
+ "n_inputs": 16,
+ "max_abs_diff_pure_vs_transformers": 2.384185791015625e-07,
+ "pred_dice_examples": [
+  0.5674,
+  0.4645,
+  0.3597,
+  0.4809,
+  0.8027,
+  0.6361
+ ],
+ "transformers": "5.27.1",
+ "pass": true
+}

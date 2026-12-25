@@ -1,0 +1,14 @@
+{
+ "model": "sam",
+ "part": "main",
+ "n_rows": 14948,
+ "n_stored": 14948,
+ "max_abs_diff": 0.0,
+ "n_over_tol": 0,
+ "tol": 0.0001,
+ "sec": 636.5,
+ "stored_source": "results_v10\\tiers\\tiers_main.csv",
+ "stored_column": "sam_iou_full",
+ "max_images": 0,
+ "suites": null
+}

@@ -1,0 +1,22 @@
+{
+ "input": "results_v10/tiers/tiers_ksdd2.csv",
+ "rows": {
+  "sam": {
+   "n": 1536,
+   "n_nan": 0,
+   "share_erroneous_of_nan": null,
+   "max_mask_area_frac_of_nan": null,
+   "auroc_rows_dropped": 0.7389,
+   "auroc_nan_as_0": 0.7389
+  },
+  "hq": {
+   "n": 1536,
+   "n_nan": 7,
+   "share_erroneous_of_nan": 1.0,
+   "max_mask_area_frac_of_nan": 0.0,
+   "auroc_rows_dropped": 0.85,
+   "auroc_nan_as_0": 0.852
+  }
+ },
+ "python": "3.14.6"
+}

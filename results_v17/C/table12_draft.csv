@@ -1,0 +1,5 @@
+model,dataset,false_box_level,n_cells,best,t1l_minus_best_alt_mean,seed_false_box_share
+hq,MVTec_AD,above median,5,"detconf 1, c2 1, T1L 1, stability 1, native 1",-0.03575217853855624,0.4772239422084623
+hq,Magnetic_Tile,at or below median,5,"c2 2, c1 1, T1L 1, c4 1",-0.02570812886630618,0.11720045739670844
+sam,MVTec_AD,above median,5,"T1L 3, detconf 1, c2 1",-0.014249999999999995,0.4772239422084623
+sam,Magnetic_Tile,at or below median,5,"T1L 2, c1 1, c2 1, native 1",-0.008543488620920326,0.11720045739670844

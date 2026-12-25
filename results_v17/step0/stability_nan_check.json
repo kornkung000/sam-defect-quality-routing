@@ -1,0 +1,53 @@
+{
+ "input": "results_v10/tiers/tiers_main.csv",
+ "sklearn": "1.9.1",
+ "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+ "rows": {
+  "sam/MVTec_AD": {
+   "auroc_rows_dropped": 0.7408,
+   "auroc_nan_as_0": 0.7408,
+   "n_dropped": 0
+  },
+  "sam/VisA": {
+   "auroc_rows_dropped": 0.7196,
+   "auroc_nan_as_0": 0.7196,
+   "n_dropped": 0
+  },
+  "sam/Magnetic_Tile": {
+   "auroc_rows_dropped": 0.7334,
+   "auroc_nan_as_0": 0.7334,
+   "n_dropped": 0
+  },
+  "hq/MVTec_AD": {
+   "auroc_rows_dropped": 0.7906,
+   "auroc_nan_as_0": 0.791,
+   "n_dropped": 5
+  },
+  "hq/VisA": {
+   "auroc_rows_dropped": 0.7447,
+   "auroc_nan_as_0": 0.7466,
+   "n_dropped": 26
+  },
+  "hq/Magnetic_Tile": {
+   "auroc_rows_dropped": 0.8704,
+   "auroc_nan_as_0": 0.8753,
+   "n_dropped": 27
+  }
+ },
+ "sam_nan_rows": {
+  "n": 0,
+  "by_suite": {},
+  "share_erroneous": null,
+  "max_mask_area_frac": null
+ },
+ "hq_nan_rows": {
+  "n": 58,
+  "by_suite": {
+   "Magnetic_Tile": 27,
+   "VisA": 26,
+   "MVTec_AD": 5
+  },
+  "share_erroneous": 1.0,
+  "max_mask_area_frac": 0.0
+ }
+}

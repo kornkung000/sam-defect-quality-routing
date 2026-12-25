@@ -1,8 +1,40 @@
 # Domain-Invariant Quality-Aware Review Routing for Zero-Shot Promptable Industrial Defect Segmentation
 
-Official reproducibility repository (**v1.0.0**) accompanying our manuscript (*Computers in Industry*).
+Official reproducibility repository accompanying our manuscript (*Computers in Industry*). The current release is **v2.0.0** (revised manuscript, V17); the original release **v1.0.0** (tag `v1.0.0`) is unchanged below.
 
 This repository lets reviewers, research supervisors, and industrial AOI engineers verify every table, statistical test, calibration diagram, downstream YOLO11n-seg result, and quantitative figure **on any standard CPU workstation in seconds without downloading the 8.5 GB third-party raw images**, and includes a **live single-pass Tier 1-Light (`T1-L` / `T1-L-noArea`) mask quality scorer demo** you can run immediately on synthetic fixtures or your own masks.
+
+---
+
+## v2.0.0: results added for the revised manuscript (V17)
+
+This release adds the code and the per-region results for the experiments of the revised manuscript. No code or result file from v1.0.0 was changed or removed.
+
+| Path | Contents |
+|---|---|
+| `results_v17/ANALYSIS_PLAN.md` | Hypotheses, primary metrics and statistics, written before the runs, with a dated log of every deviation |
+| `results_v17/RESULTS_SUMMARY.md` | All results, including those where T1-L is not better, with the source file of each number |
+| `results_v17/step0/` | Checks of earlier numbers (stability with missing values, Tables 5 and 10, the routing patch) |
+| `results_v17/A/` | Experiment A: 5 new image splits (seeds 101 to 105) x 3 training seeds; split manifests (`splits.json`), per-region scores, downstream YOLO11n-seg results and the analysis |
+| `results_v17/B/b1_qnet/`, `B/b1_masks/*.csv` | Experiment B1: a learned quality network compared with T1-L |
+| `results_v17/B/b2_evanyseg/` | Experiment B2: EvanySeg (ViT-B and ResNet-101), predictions per mask, summary and runtime |
+| `results_v17/C/` | Experiment C: T1-L trained on boxes from cross-fitted detectors |
+| `results_v17/D_lock/` | Experiment D: the four routers saved before MPDD and MVTec AD 2 were downloaded, with `LOCK.json` (SHA-256 of each file and of the training data) |
+| `results_v17/D/` | Experiment D: results of the locked routers on MPDD and MVTec AD 2 |
+| `results_v17/paper_numbers_AC.json`, `paper_numbers_BD.json` | Every number of the manuscript that comes from V17, with the SHA-256 of the source files |
+| `results_v14/`, `results_v16/`, `results_v12/round2_repeatability/` | Ten-seed SAM 2.1-S downstream runs, robustness checks and the repeatability audit used in the manuscript |
+| `scripts/v13_*.py`, `v14_*.py`, `v16_*.py`, `v17_*.py` | The scripts that produced these folders (each script states its inputs, outputs and seeds in its header) |
+
+Regenerate the manuscript numbers from the released files (CPU, no images needed):
+
+```bash
+python scripts/v17_paper_numbers.py      # writes results_v17/paper_numbers_AC.json
+python scripts/v17_paper_numbers_BD.py   # writes results_v17/paper_numbers_BD.json
+```
+
+Both files should come out byte-identical to the released ones. To check that the locked routers were not changed, compare the SHA-256 of each `results_v17/D_lock/*.pkl` with `files_sha256` in `LOCK.json`.
+
+Not included: images of the third-party datasets and anything copied from them (YOLO training folders, image crops), trained YOLO weights, and run logs. In `results_v17/D/samples_*.json` and `download_manifest_*.json`, the local folder in front of `industrial_benchmark\` was removed from the paths; nothing else in these files was changed. The script for SAM 3 (not run) and the materials for a planned study with inspectors (not part of this manuscript) are not included.
 
 ---
 

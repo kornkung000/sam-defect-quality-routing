@@ -1,0 +1,22 @@
+{
+ "seed_train": {
+  "total": 107,
+  "MVTec_AD": 45,
+  "Magnetic_Tile": 62
+ },
+ "seed_val": {
+  "total": 30,
+  "MVTec_AD": 15,
+  "Magnetic_Tile": 15
+ },
+ "pool": {
+  "total": 414,
+  "MVTec_AD": 180,
+  "Magnetic_Tile": 234
+ },
+ "test": {
+  "total": 137,
+  "MVTec_AD": 60,
+  "Magnetic_Tile": 77
+ }
+}

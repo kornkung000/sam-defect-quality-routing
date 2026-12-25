@@ -1,0 +1,664 @@
+[
+ {
+  "ref": "Alobaedy, M.M., 2026. Predicting silent failures of SAM-family video trackers without ground truth: detection, calibrated alarms, and correction scheduling. Preprints.org. https://doi.org/10.20944/preprints202611.2287.v1",
+  "doi": "10.20944/preprints202611.2287.v1",
+  "crossref_status": 200,
+  "cr_title": "Predicting Silent Failures of SAM-Family Video Trackers Without Ground Truth: Detection, Calibrated Alarms, and Correction Scheduling",
+  "cr_year": 2026,
+  "cr_first_author": "Alobaedy",
+  "cr_container": "",
+  "cr_volume": null,
+  "cr_page": null,
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Batzner, K., Heckler, L., König, R., 2024. EfficientAD: accurate visual anomaly detection at millisecond-level latencies. In: Proc. IEEE/CVF Winter Conf. Appl. Comput. Vis. (WACV), pp. 127–137. https://doi.org/10.1109/WACV57701.2024.00020",
+  "doi": "10.1109/WACV57701.2024.00020",
+  "crossref_status": 200,
+  "cr_title": "EfficientAD: Accurate Visual Anomaly Detection at Millisecond-Level Latencies",
+  "cr_year": 2024,
+  "cr_first_author": "Batzner",
+  "cr_container": "2024 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
+  "cr_volume": null,
+  "cr_page": "127-137",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Benenson, R., Popov, S., Ferrari, V., 2019. Large-scale interactive object segmentation with human annotators. In: Proc. IEEE/CVF CVPR, pp. 11692–11701. https://doi.org/10.1109/CVPR.2019.01197",
+  "doi": "10.1109/CVPR.2019.01197",
+  "crossref_status": 200,
+  "cr_title": "Large-Scale Interactive Object Segmentation With Human Annotators",
+  "cr_year": 2019,
+  "cr_first_author": "Benenson",
+  "cr_container": "2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "cr_volume": null,
+  "cr_page": "11692-11701",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Bergmann, P., Batzner, K., Fauser, M., Sattlegger, D., Steger, C., 2021. The MVTec anomaly detection dataset: a comprehensive real-world dataset for unsupervised anomaly detection. Int. J. Comput. Vis. 129, 1038–1059. https://doi.org/10.1007/s11263-020-01400-4",
+  "doi": "10.1007/s11263-020-01400-4",
+  "crossref_status": 200,
+  "cr_title": "The MVTec Anomaly Detection Dataset: A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection",
+  "cr_year": 2021,
+  "cr_first_author": "Bergmann",
+  "cr_container": "International Journal of Computer Vision",
+  "cr_volume": "129",
+  "cr_page": "1038-1059",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Bergmann, P., Batzner, K., Fauser, M., Sattlegger, D., Steger, C., 2022. Beyond dents and scratches: logical constraints in unsupervised anomaly detection and localization. Int. J. Comput. Vis. 130, 947–969. https://doi.org/10.1007/s11263-022-01578-9",
+  "doi": "10.1007/s11263-022-01578-9",
+  "crossref_status": 200,
+  "cr_title": "Beyond Dents and Scratches: Logical Constraints in Unsupervised Anomaly Detection and Localization",
+  "cr_year": 2022,
+  "cr_first_author": "Bergmann",
+  "cr_container": "International Journal of Computer Vision",
+  "cr_volume": "130",
+  "cr_page": "947-969",
+  "title_sim": 0.02
+ },
+ {
+  "ref": "Bergmann, P., Fauser, M., Sattlegger, D., Steger, C., 2019. MVTec AD—a comprehensive real-world dataset for unsupervised anomaly detection. In: Proc. IEEE/CVF CVPR, pp. 9584–9592. https://doi.org/10.1109/CVPR.2019.00982",
+  "doi": "10.1109/CVPR.2019.00982",
+  "crossref_status": 200,
+  "cr_title": "MVTec AD — A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection",
+  "cr_year": 2019,
+  "cr_first_author": "Bergmann",
+  "cr_container": "2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "cr_volume": null,
+  "cr_page": "9584-9592",
+  "title_sim": 0.86
+ },
+ {
+  "ref": "Božič, J., Tabernik, D., Skočaj, D., 2021. Mixed supervision for surface-defect detection: from weakly to fully supervised learning. Comput. Ind. 129, 103459. https://doi.org/10.1016/j.compind.2021.103459",
+  "doi": "10.1016/j.compind.2021.103459",
+  "crossref_status": 200,
+  "cr_title": "Mixed supervision for surface-defect detection: From weakly to fully supervised learning",
+  "cr_year": 2021,
+  "cr_first_author": "Božič",
+  "cr_container": "Computers in Industry",
+  "cr_volume": "129",
+  "cr_page": "103459",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Brier, G.W., 1950. Verification of forecasts expressed in terms of probability. Mon. Weather Rev. 78 (1), 1–3. https://doi.org/10.1175/1520-0493(1950)078<0001:VOFEIT>2.0.CO;2",
+  "doi": "10.1175/1520-0493(1950)078<0001:VOFEIT>2.0.CO;2",
+  "crossref_status": 200,
+  "cr_title": "VERIFICATION OF FORECASTS EXPRESSED IN TERMS OF PROBABILITY",
+  "cr_year": 1950,
+  "cr_first_author": "BRIER",
+  "cr_container": "Monthly Weather Review",
+  "cr_volume": "78",
+  "cr_page": "1-3",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Carion, N., Gustafson, L., Hu, Y.-T., Debnath, S., Hu, R., Surís, D., Ryali, C.K., Alwala, K.V., Khedr, H., Huang, A., et al., 2026. SAM 3: segment anything with concepts. In: Proc. Int. Conf. Learn. Represent. (ICLR). arXiv:2511.16719.",
+  "arxiv": "2511.16719",
+  "arxiv_title": "SAM 3: Segment Anything with Concepts",
+  "arxiv_first_author": "Nicolas Carion",
+  "arxiv_published": "2025-11-20T18:59:56Z"
+ },
+ {
+  "ref": "Carvalho, P., Lafou, M., Durupt, A., Leblanc, A., Grandvalet, Y., 2024. Detecting visual anomalies in an industrial environment: Unsupervised methods put to the test on the AutoVI dataset. Comput. Ind. 163, 104151. https://doi.org/10.1016/j.compind.2024.104151",
+  "doi": "10.1016/j.compind.2024.104151",
+  "crossref_status": 200,
+  "cr_title": "Detecting visual anomalies in an industrial environment: Unsupervised methods put to the test on the AutoVI dataset",
+  "cr_year": 2024,
+  "cr_first_author": "Carvalho",
+  "cr_container": "Computers in Industry",
+  "cr_volume": "163",
+  "cr_page": "104151",
+  "title_sim": 0.01
+ },
+ {
+  "ref": "Czimmermann, T., Ciuti, G., Milazzo, M., Chiurazzi, M., Roccella, S., Oddo, C.M., Dario, P., 2020. Visual-based defect detection and classification approaches for industrial applications—a survey. Sensors 20, 1459. https://doi.org/10.3390/s20051459",
+  "doi": "10.3390/s20051459",
+  "crossref_status": 200,
+  "cr_title": "Visual-Based Defect Detection and Classification Approaches for Industrial Applications—A SURVEY",
+  "cr_year": 2020,
+  "cr_first_author": "Czimmermann",
+  "cr_container": "Sensors",
+  "cr_volume": "20",
+  "cr_page": "1459",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "de Celis, G., Martinez, G., Aguinaga, I., 2027. From foundation models to the factory floor: Evaluating automated annotation for disassembly tasks supported by mixed reality. Comput. Ind. 182, 104564. https://doi.org/10.1016/j.compind.2026.104564",
+  "doi": "10.1016/j.compind.2026.104564",
+  "crossref_status": 200,
+  "cr_title": "From foundation models to the factory floor: Evaluating automated annotation for disassembly tasks supported by mixed reality",
+  "cr_year": 2027,
+  "cr_first_author": "de Celis",
+  "cr_container": "Computers in Industry",
+  "cr_volume": "182",
+  "cr_page": "104564",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Demšar, J., 2006. Statistical comparisons of classifiers over multiple data sets. J. Mach. Learn. Res. 7, 1–30."
+ },
+ {
+  "ref": "Deng, G., Zou, K., Ren, K., Wang, M., Yuan, X., Ying, S., Fu, H., 2023. SAMU: multi-box prompts triggered uncertainty estimation for reliable SAM in medical image. arXiv:2307.04973.",
+  "arxiv": "2307.04973",
+  "arxiv_title": "SAM-U: Multi-box prompts triggered uncertainty estimation for reliable SAM in medical image",
+  "arxiv_first_author": "Guoyao Deng",
+  "arxiv_published": "2023-07-11T02:27:45Z"
+ },
+ {
+  "ref": "Efron, B., Tibshirani, R.J., 1993. An Introduction to the Bootstrap. Chapman & Hall, New York."
+ },
+ {
+  "ref": "Friedman, J.H., 2001. Greedy function approximation: a gradient boosting machine. Ann. Stat. 29, 1189–1232. https://doi.org/10.1214/aos/1013203451",
+  "doi": "10.1214/aos/1013203451",
+  "crossref_status": 200,
+  "cr_title": "Greedy function approximation: A gradient boosting machine.",
+  "cr_year": 2001,
+  "cr_first_author": "Friedman",
+  "cr_container": "The Annals of Statistics",
+  "cr_volume": "29",
+  "cr_page": "1189-1232",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Geifman, Y., El-Yaniv, R., 2017. Selective classification for deep neural networks. In: Adv. Neural Inf. Process. Syst. 30 (NIPS 2017)."
+ },
+ {
+  "ref": "Guo, C., Pleiss, G., Sun, Y., Weinberger, K.Q., 2017. On calibration of modern neural networks. In: Proc. 34th Int. Conf. Mach. Learn. (ICML), PMLR 70, pp. 1321–1330."
+ },
+ {
+  "ref": "Holm, S., 1979. A simple sequentially rejective multiple test procedure. Scand. J. Stat. 6, 65–70."
+ },
+ {
+  "ref": "Huang, Y., Qiu, C., Yuan, K., 2020. Surface defect saliency of magnetic tile. Vis. Comput. 36, 85–96. https://doi.org/10.1007/s00371-018-1588-5",
+  "doi": "10.1007/s00371-018-1588-5",
+  "crossref_status": 200,
+  "cr_title": "Surface defect saliency of magnetic tile",
+  "cr_year": 2018,
+  "cr_first_author": "Huang",
+  "cr_container": "The Visual Computer",
+  "cr_volume": "36",
+  "cr_page": "85-96",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Huang, Z., Huang, L., Gong, Y., Huang, C., Wang, X., 2019. Mask scoring R-CNN. In: Proc. IEEE/CVF CVPR, pp. 6402–6411. https://doi.org/10.1109/CVPR.2019.00657",
+  "doi": "10.1109/CVPR.2019.00657",
+  "crossref_status": 200,
+  "cr_title": "Mask Scoring R-CNN",
+  "cr_year": 2019,
+  "cr_first_author": "Huang",
+  "cr_container": "2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "cr_volume": null,
+  "cr_page": "6402-6411",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Jha, S.B., Babiceanu, R.F., 2023. Deep CNN-based visual defect detection: Survey of current literature. Comput. Ind. 148, 103911. https://doi.org/10.1016/j.compind.2023.103911",
+  "doi": "10.1016/j.compind.2023.103911",
+  "crossref_status": 200,
+  "cr_title": "Deep CNN-based visual defect detection: Survey of current literature",
+  "cr_year": 2023,
+  "cr_first_author": "Jha",
+  "cr_container": "Computers in Industry",
+  "cr_volume": "148",
+  "cr_page": "103911",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Ji, W., Li, J., Bi, Q., Liu, T., Li, W., Cheng, L., 2024. Segment anything is not always perfect: an investigation of SAM on different real-world applications. Mach. Intell. Res. 21, 617–630. https://doi.org/10.1007/s11633-023-1385-0",
+  "doi": "10.1007/s11633-023-1385-0",
+  "crossref_status": 200,
+  "cr_title": "Segment Anything Is Not Always Perfect: An Investigation of SAM on Different Real-world Applications",
+  "cr_year": 2024,
+  "cr_first_author": "Ji",
+  "cr_container": "Machine Intelligence Research",
+  "cr_volume": "21",
+  "cr_page": "617-630",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Jocher, G., Qiu, J., 2024. Ultralytics YOLO11. Software, version 11.0.0. https://github.com/ultralytics/ultralytics"
+ },
+ {
+  "ref": "Ke, G., Meng, Q., Finley, T., Wang, T., Chen, W., Ma, W., Ye, Q., Liu, T.-Y., 2017. LightGBM: a highly efficient gradient boosting decision tree. In: Adv. Neural Inf. Process. Syst. 30 (NIPS 2017)."
+ },
+ {
+  "ref": "Ke, L., Ye, M., Danelljan, M., Liu, Y., Tai, Y.-W., Tang, C.-K., Yu, F., 2023. Segment anything in high quality. In: Adv. Neural Inf. Process. Syst. 36 (NeurIPS 2023), pp. 29914–29934. https://doi.org/10.52202/075280-1303",
+  "doi": "10.52202/075280-1303",
+  "crossref_status": 200,
+  "cr_title": "Segment Anything in High Quality",
+  "cr_year": 2023,
+  "cr_first_author": "Ke",
+  "cr_container": "Advances in Neural Information Processing Systems 36",
+  "cr_volume": null,
+  "cr_page": "29914-29934",
+  "title_sim": 0.03
+ },
+ {
+  "ref": "Kirillov, A., Mintun, E., Ravi, N., Mao, H., Rolland, C., Gustafson, L., Xiao, T., Whitehead, S., Berg, A.C., Lo, W.-Y., et al., 2023. Segment anything. In: Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV), pp. 3992–4003. https://doi.org/10.1109/ICCV51070.2023.00371",
+  "doi": "10.1109/ICCV51070.2023.00371",
+  "crossref_status": 200,
+  "cr_title": "Segment Anything",
+  "cr_year": 2023,
+  "cr_first_author": "Kirillov",
+  "cr_container": "2023 IEEE/CVF International Conference on Computer Vision (ICCV)",
+  "cr_volume": null,
+  "cr_page": "3992-4003",
+  "title_sim": 0.06
+ },
+ {
+  "ref": "Lad, V., Mueller, J., 2023. Estimating label quality and errors in semantic segmentation data via any model. In: ICML Workshop on Data-centric Machine Learning Research. arXiv:2307.05080.",
+  "arxiv": "2307.05080",
+  "arxiv_title": "Estimating label quality and errors in semantic segmentation data via any model",
+  "arxiv_first_author": "Vedang Lad",
+  "arxiv_published": "2023-07-11T07:29:09Z"
+ },
+ {
+  "ref": "Lendering, C., Akdag, E., Bondarev, E., 2026. Boxes2Pixels: learning defect segmentation from noisy SAM masks. arXiv:2604.11162.",
+  "arxiv": "2604.11162",
+  "arxiv_title": "Boxes2Pixels: Learning Defect Segmentation from Noisy SAM Masks",
+  "arxiv_first_author": "Camile Lendering",
+  "arxiv_published": "2026-04-13T08:25:45Z"
+ },
+ {
+  "ref": "Leng, J., Sha, W., Wang, B., Zheng, P., Zhuang, C., Liu, Q., Wuest, T., Mourtzis, D., Wang, L., 2022. Industry 5.0: prospect and retrospect. J. Manuf. Syst. 65, 279–295. https://doi.org/10.1016/j.jmsy.2022.09.017",
+  "doi": "10.1016/j.jmsy.2022.09.017",
+  "crossref_status": 200,
+  "cr_title": "Industry 5.0: Prospect and retrospect",
+  "cr_year": 2022,
+  "cr_first_author": "Leng",
+  "cr_container": "Journal of Manufacturing Systems",
+  "cr_volume": "65",
+  "cr_page": "279-295",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Lin, T.-Y., Maire, M., Belongie, S., Hays, J., Perona, P., Ramanan, D., Dollár, P., Zitnick, C.L., 2014. Microsoft COCO: common objects in context. In: Proc. Eur. Conf. Comput. Vis. (ECCV), pp. 740–755. https://doi.org/10.1007/978-3-319-10602-1_48",
+  "doi": "10.1007/978-3-319-10602-1_48",
+  "crossref_status": 200,
+  "cr_title": "Microsoft COCO: Common Objects in Context",
+  "cr_year": 2014,
+  "cr_first_author": "Lin",
+  "cr_container": "Lecture Notes in Computer Science",
+  "cr_volume": null,
+  "cr_page": "740-755",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Liu, S., Zeng, Z., Ren, T., Li, F., Zhang, H., Yang, J., Jiang, Q., Li, C., Yang, J., Su, H., et al., 2024. Grounding DINO: marrying DINO with grounded pre-training for open-set object detection. In: Proc. Eur. Conf. Comput. Vis. (ECCV), Lect. Notes Comput. Sci., Springer, Cham, pp. 38–55. https://doi.org/10.1007/978-3-031-72970-6_3",
+  "doi": "10.1007/978-3-031-72970-6_3",
+  "crossref_status": 200,
+  "cr_title": "Grounding DINO: Marrying DINO with Grounded Pre-training for Open-Set Object Detection",
+  "cr_year": 2024,
+  "cr_first_author": "Liu",
+  "cr_container": "Lecture Notes in Computer Science",
+  "cr_volume": null,
+  "cr_page": "38-55",
+  "title_sim": 0.29
+ },
+ {
+  "ref": "Ma, J., He, Y., Li, F., Han, L., You, C., Wang, B., 2024. Segment anything in medical images. Nat. Commun. 15, 654. https://doi.org/10.1038/s41467-024-44824-z",
+  "doi": "10.1038/s41467-024-44824-z",
+  "crossref_status": 200,
+  "cr_title": "Segment anything in medical images",
+  "cr_year": 2024,
+  "cr_first_author": "Ma",
+  "cr_container": "Nature Communications",
+  "cr_volume": "15",
+  "cr_page": "654",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Mazurowski, M.A., Dong, H., Gu, H., Yang, J., Konz, N., Zhang, Y., 2023. Segment anything model for medical image analysis: an experimental study. Med. Image Anal. 89, 102918. https://doi.org/10.1016/j.media.2023.102918",
+  "doi": "10.1016/j.media.2023.102918",
+  "crossref_status": 200,
+  "cr_title": "Segment anything model for medical image analysis: An experimental study",
+  "cr_year": 2023,
+  "cr_first_author": "Mazurowski",
+  "cr_container": "Medical Image Analysis",
+  "cr_volume": "89",
+  "cr_page": "102918",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Meng, X., Ma, Y., Qu, H., Zhou, J., Gao, M., Wang, Y., Liu, M., 2026. Prompt-aware feature recomposition for interactive defect segmentation. IEEE Trans. Ind. Inform. 22 (9), 7634–7644. https://doi.org/10.1109/TII.2026.3687424",
+  "doi": "10.1109/TII.2026.3687424",
+  "crossref_status": 200,
+  "cr_title": "Prompt-Aware Feature Recomposition for Interactive Defect Segmentation",
+  "cr_year": 2026,
+  "cr_first_author": "Meng",
+  "cr_container": "IEEE Transactions on Industrial Informatics",
+  "cr_volume": "22",
+  "cr_page": "7634-7644",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Mumuni, F., Mumuni, A., 2024. Segment anything model for automated image data annotation: empirical studies using text prompts from Grounding DINO. arXiv:2406.19057.",
+  "arxiv": "2406.19057",
+  "arxiv_title": "Segment Anything Model for automated image data annotation: empirical studies using text prompts from Grounding DINO",
+  "arxiv_first_author": "Fuseini Mumuni",
+  "arxiv_published": "2024-06-27T10:08:29Z"
+ },
+ {
+  "ref": "Nahar, L., Islam, M.S., Awrangjeb, M., Verhoeve, R., 2025. Automated corner grading of trading cards: Defect identification and confidence calibration through deep learning. Comput. Ind. 164, 104187. https://doi.org/10.1016/j.compind.2024.104187",
+  "doi": "10.1016/j.compind.2024.104187",
+  "crossref_status": 200,
+  "cr_title": "Automated corner grading of trading cards: Defect identification and confidence calibration through deep learning",
+  "cr_year": 2025,
+  "cr_first_author": "Nahar",
+  "cr_container": "Computers in Industry",
+  "cr_volume": "164",
+  "cr_page": "104187",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Northcutt, C., Jiang, L., Chuang, I., 2021. Confident learning: estimating uncertainty in dataset labels. J. Artif. Intell. Res. 70, 1373–1411. https://doi.org/10.1613/jair.1.12125",
+  "doi": "10.1613/jair.1.12125",
+  "crossref_status": 200,
+  "cr_title": "Confident Learning: Estimating Uncertainty in Dataset Labels",
+  "cr_year": 2021,
+  "cr_first_author": "Northcutt",
+  "cr_container": "Journal of Artificial Intelligence Research",
+  "cr_volume": "70",
+  "cr_page": "1373-1411",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Ovadia, Y., Fertig, E., Ren, J., Nado, Z., Sculley, D., Nowozin, S., Dillon, J.V., Lakshminarayanan, B., Snoek, J., 2019. Can you trust your model's uncertainty? Evaluating predictive uncertainty under dataset shift. In: Adv. Neural Inf. Process. Syst. 32 (NeurIPS 2019)."
+ },
+ {
+  "ref": "Papadopoulos, D.P., Uijlings, J.R.R., Keller, F., Ferrari, V., 2017. Extreme clicking for efficient object annotation. In: Proc. IEEE Int. Conf. Comput. Vis. (ICCV), pp. 4940–4949. https://doi.org/10.1109/ICCV.2017.528",
+  "doi": "10.1109/ICCV.2017.528",
+  "crossref_status": 200,
+  "cr_title": "Extreme Clicking for Efficient Object Annotation",
+  "cr_year": 2017,
+  "cr_first_author": "Papadopoulos",
+  "cr_container": "2017 IEEE International Conference on Computer Vision (ICCV)",
+  "cr_volume": null,
+  "cr_page": "4940-4949",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Pedregosa, F., Varoquaux, G., Gramfort, A., Michel, V., Thirion, B., Grisel, O., Blondel, M., Prettenhofer, P., Weiss, R., Dubourg, V., et al., 2011. Scikit-learn: machine learning in Python. J. Mach. Learn. Res. 12, 2825–2830."
+ },
+ {
+  "ref": "Platt, J.C., 1999. Probabilistic outputs for support vector machines and comparisons to regularized likelihood methods. In: Smola, A.J., Bartlett, P.L., Schölkopf, B., Schuurmans, D. (Eds.), Advances in Large Margin Classifiers, MIT Press, Cambridge, MA, pp. 61–74."
+ },
+ {
+  "ref": "Pu, C., Zhang, Y., Niu, M., Lin, Z., Lu, L., Wang, J., 2027. PCNet: A prior-knowledge-driven contrastive network for few-shot detection of solder joint defects. Comput. Ind. 182, 104570. https://doi.org/10.1016/j.compind.2026.104570",
+  "doi": "10.1016/j.compind.2026.104570",
+  "crossref_status": 200,
+  "cr_title": "PCNet: A prior-knowledge-driven contrastive network for few-shot detection of solder joint defects",
+  "cr_year": 2027,
+  "cr_first_author": "Pu",
+  "cr_container": "Computers in Industry",
+  "cr_volume": "182",
+  "cr_page": "104570",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Ravi, N., Gabeur, V., Hu, Y.-T., Hu, R., Ryali, C., Ma, T., Khedr, H., Rädle, R., Rolland, C., Gustafson, L., et al., 2025. SAM 2: segment anything in images and videos. In: Proc. Int. Conf. Learn. Represent. (ICLR). arXiv:2408.00714.",
+  "arxiv": "2408.00714",
+  "arxiv_title": "SAM 2: Segment Anything in Images and Videos",
+  "arxiv_first_author": "Nikhila Ravi",
+  "arxiv_published": "2024-08-01T17:00:08Z"
+ },
+ {
+  "ref": "Ren, P., Xiao, Y., Chang, X., Huang, P.-Y., Li, Z., Gupta, B.B., Chen, X., Wang, X., 2021. A survey of deep active learning. ACM Comput. Surv. 54, 180. https://doi.org/10.1145/3472291",
+  "doi": "10.1145/3472291",
+  "crossref_status": 200,
+  "cr_title": "A Survey of Deep Active Learning",
+  "cr_year": 2021,
+  "cr_first_author": "Ren",
+  "cr_container": "ACM Computing Surveys",
+  "cr_volume": "54",
+  "cr_page": "1-40",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Ren, T., Liu, S., Zeng, A., Lin, J., Li, K., Cao, H., Chen, J., Huang, X., Chen, Y., Yan, F., et al., 2024. Grounded SAM: assembling open-world models for diverse visual tasks. arXiv:2401.14159.",
+  "arxiv": "2401.14159",
+  "arxiv_title": "Grounded SAM: Assembling Open-World Models for Diverse Visual Tasks",
+  "arxiv_first_author": "Tianhe Ren",
+  "arxiv_published": "2024-01-25T13:12:09Z"
+ },
+ {
+  "ref": "Robinson, R., Valindria, V.V., Bai, W., Oktay, O., Kainz, B., Suzuki, H., Sanghvi, M.M., Aung, N., Paiva, J.M., Zemrak, F., et al., 2019. Automated quality control in image segmentation: application to the UK Biobank cardiovascular magnetic resonance imaging study. J. Cardiovasc. Magn. Reson. 21, 18. https://doi.org/10.1186/s12968-019-0523-x",
+  "doi": "10.1186/s12968-019-0523-x",
+  "crossref_status": 200,
+  "cr_title": "Automated quality control in image segmentation: application to the UK Biobank cardiovascular magnetic resonance imaging study",
+  "cr_year": 2019,
+  "cr_first_author": "Robinson",
+  "cr_container": "Journal of Cardiovascular Magnetic Resonance",
+  "cr_volume": "21",
+  "cr_page": "18",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Roth, K., Pemula, L., Zepeda, J., Schölkopf, B., Brox, T., Gehler, P., 2022. Towards total recall in industrial anomaly detection. In: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR), pp. 14298–14308. https://doi.org/10.1109/CVPR52688.2022.01392",
+  "doi": "10.1109/CVPR52688.2022.01392",
+  "crossref_status": 200,
+  "cr_title": "Towards Total Recall in Industrial Anomaly Detection",
+  "cr_year": 2022,
+  "cr_first_author": "Roth",
+  "cr_container": "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "cr_volume": null,
+  "cr_page": "14298-14308",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Rottmann, M., Colling, P., Hack, T.P., Chan, R., Hüger, F., Schlicht, P., Gottschalk, H., 2020. Prediction error meta classification in semantic segmentation: detection via aggregated dispersion measures of softmax probabilities. In: Proc. Int. Jt. Conf. Neural Netw. (IJCNN), pp. 1–9. https://doi.org/10.1109/IJCNN48605.2020.9206659",
+  "doi": "10.1109/IJCNN48605.2020.9206659",
+  "crossref_status": 200,
+  "cr_title": "Prediction Error Meta Classification in Semantic Segmentation: Detection via Aggregated Dispersion Measures of Softmax Probabilities",
+  "cr_year": 2020,
+  "cr_first_author": "Rottmann",
+  "cr_container": "2020 International Joint Conference on Neural Networks (IJCNN)",
+  "cr_volume": null,
+  "cr_page": "1-9",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Senbi, A., Huang, T., Lyu, F., Li, Q., Tao, Y., Shao, W., Chen, Q., Wang, C., Wang, S., Zhou, T., et al., 2024. Towards ground-truth-free evaluation of any segmentation in medical images. arXiv:2409.14874.",
+  "arxiv": "2409.14874",
+  "arxiv_title": "Towards Ground-truth-free Evaluation of Any Segmentation in Medical Images",
+  "arxiv_first_author": "Ahjol Senbi",
+  "arxiv_published": "2024-09-23T10:12:08Z"
+ },
+ {
+  "ref": "Sime, D.M., Wang, G., Zeng, Z., Peng, B., 2023. Uncertainty-aware and dynamically-mixed pseudo-labels for semi-supervised defect segmentation. Comput. Ind. 152, 103995. https://doi.org/10.1016/j.compind.2023.103995",
+  "doi": "10.1016/j.compind.2023.103995",
+  "crossref_status": 200,
+  "cr_title": "Uncertainty-aware and dynamically-mixed pseudo-labels for semi-supervised defect segmentation",
+  "cr_year": 2023,
+  "cr_first_author": "Sime",
+  "cr_container": "Computers in Industry",
+  "cr_volume": "152",
+  "cr_page": "103995",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Sofiiuk, K., Petrov, I.A., Konushin, A., 2022. Reviving iterative training with mask guidance for interactive segmentation. In: Proc. IEEE Int. Conf. Image Process. (ICIP), pp. 3141–3145. https://doi.org/10.1109/ICIP46576.2022.9897365",
+  "doi": "10.1109/ICIP46576.2022.9897365",
+  "crossref_status": 200,
+  "cr_title": "Reviving Iterative Training with Mask Guidance for Interactive Segmentation",
+  "cr_year": 2022,
+  "cr_first_author": "Sofiiuk",
+  "cr_container": "2022 IEEE International Conference on Image Processing (ICIP)",
+  "cr_volume": null,
+  "cr_page": "3141-3145",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Song, K., Cui, W., Yu, H., Li, X., Yan, Y., 2024. SAM era: can it segment any industrial surface defects? Comput. Mater. Contin. 78 (3), 3953–3969. https://doi.org/10.32604/cmc.2024.048451",
+  "doi": "10.32604/cmc.2024.048451",
+  "crossref_status": 200,
+  "cr_title": "SAM Era: Can It Segment Any Industrial Surface Defects?",
+  "cr_year": 2024,
+  "cr_first_author": "Song",
+  "cr_container": "Computers, Materials &amp; Continua",
+  "cr_volume": "78",
+  "cr_page": "3953-3969",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Tabernik, D., Šela, S., Skvarč, J., Skočaj, D., 2020. Segmentation-based deep-learning approach for surface-defect detection. J. Intell. Manuf. 31, 759–776. https://doi.org/10.1007/s10845-019-01476-x",
+  "doi": "10.1007/s10845-019-01476-x",
+  "crossref_status": 200,
+  "cr_title": "Segmentation-based deep-learning approach for surface-defect detection",
+  "cr_year": 2019,
+  "cr_first_author": "Tabernik",
+  "cr_container": "Journal of Intelligent Manufacturing",
+  "cr_volume": "31",
+  "cr_page": "759-776",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Valindria, V.V., Lavdas, I., Bai, W., Kamnitsas, K., Aboagye, E.O., Rockall, A.G., Rueckert, D., Glocker, B., 2017. Reverse classification accuracy: predicting segmentation performance in the absence of ground truth. IEEE Trans. Med. Imaging 36 (8), 1597–1606. https://doi.org/10.1109/TMI.2017.2665165",
+  "doi": "10.1109/TMI.2017.2665165",
+  "crossref_status": 200,
+  "cr_title": "Reverse Classification Accuracy: Predicting Segmentation Performance in the Absence of Ground Truth",
+  "cr_year": 2017,
+  "cr_first_author": "Valindria",
+  "cr_container": "IEEE Transactions on Medical Imaging",
+  "cr_volume": "36",
+  "cr_page": "1597-1606",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Wan, P.K., Leirmo, T.L., 2023. Human-centric zero-defect manufacturing: State-of-the-art review, perspectives, and challenges. Comput. Ind. 144, 103792. https://doi.org/10.1016/j.compind.2022.103792",
+  "doi": "10.1016/j.compind.2022.103792",
+  "crossref_status": 200,
+  "cr_title": "Human-centric zero-defect manufacturing: State-of-the-art review, perspectives, and challenges",
+  "cr_year": 2023,
+  "cr_first_author": "Wan",
+  "cr_container": "Computers in Industry",
+  "cr_volume": "144",
+  "cr_page": "103792",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Wilcoxon, F., 1945. Individual comparisons by ranking methods. Biom. Bull. 1, 80–83. https://doi.org/10.2307/3001968",
+  "doi": "10.2307/3001968",
+  "crossref_status": 200,
+  "cr_title": "Individual Comparisons by Ranking Methods",
+  "cr_year": 1945,
+  "cr_first_author": "Wilcoxon",
+  "cr_container": "Biometrics Bulletin",
+  "cr_volume": "1",
+  "cr_page": "80",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Wu, L., Xu, S., Liao, W., Fujimura, S., 2026. CHIPS: human-AI collaborative prompt generation for industrial defect segmentation. Int. J. Adv. Manuf. Technol. 143, 3413–3426. https://doi.org/10.1007/s00170-026-17765-8",
+  "doi": "10.1007/s00170-026-17765-8",
+  "crossref_status": 200,
+  "cr_title": "CHIPS: Human-AI collaborative prompt generation for industrial defect segmentation",
+  "cr_year": 2026,
+  "cr_first_author": "Wu",
+  "cr_container": "The International Journal of Advanced Manufacturing Technology",
+  "cr_volume": "143",
+  "cr_page": "3413-3426",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Wu, Z., Zhao, S., Zhang, Y., Jin, Y., 2025. DefectSAM: prototype prompt guided SAM for few-shot defect segmentation. IEEE Trans. Instrum. Meas. 74, 5015513. https://doi.org/10.1109/TIM.2025.3548183",
+  "doi": "10.1109/TIM.2025.3548183",
+  "crossref_status": 200,
+  "cr_title": "DefectSAM: Prototype Prompt Guided SAM for Few-Shot Defect Segmentation",
+  "cr_year": 2025,
+  "cr_first_author": "Wu",
+  "cr_container": "IEEE Transactions on Instrumentation and Measurement",
+  "cr_volume": "74",
+  "cr_page": "1-13",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Xu, N., Price, B., Cohen, S., Yang, J., Huang, T., 2016. Deep interactive object selection. In: Proc. IEEE CVPR, pp. 373–381. https://doi.org/10.1109/CVPR.2016.47",
+  "doi": "10.1109/CVPR.2016.47",
+  "crossref_status": 200,
+  "cr_title": "Deep Interactive Object Selection",
+  "cr_year": 2016,
+  "cr_first_author": "Xu",
+  "cr_container": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "cr_volume": null,
+  "cr_page": "373-381",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Xu, X., Lu, Y., Vogel-Heuser, B., Wang, L., 2021. Industry 4.0 and Industry 5.0—inception, conception and perception. J. Manuf. Syst. 61, 530–535. https://doi.org/10.1016/j.jmsy.2021.10.006",
+  "doi": "10.1016/j.jmsy.2021.10.006",
+  "crossref_status": 200,
+  "cr_title": "Industry 4.0 and Industry 5.0—Inception, conception and perception",
+  "cr_year": 2021,
+  "cr_first_author": "Xu",
+  "cr_container": "Journal of Manufacturing Systems",
+  "cr_volume": "61",
+  "cr_page": "530-535",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Yan, F., Jiang, X., Lu, Y., Cao, J., Xu, M., 2025. DefectSAM: hierarchically adapting SAM for pixel-wise surface defect detection. IEEE Trans. Neural Netw. Learn. Syst. 36 (10), 18830–18843. https://doi.org/10.1109/TNNLS.2025.3585887",
+  "doi": "10.1109/TNNLS.2025.3585887",
+  "crossref_status": 200,
+  "cr_title": "DefectSAM: Hierarchically Adapting SAM for Pixel-Wise Surface Defect Detection",
+  "cr_year": 2025,
+  "cr_first_author": "Yan",
+  "cr_container": "IEEE Transactions on Neural Networks and Learning Systems",
+  "cr_volume": "36",
+  "cr_page": "18830-18843",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Yang, X., Fan, X., Zhao, P., Shi, P., 2026. Defect SAM adapter: dual-path dynamic adapting segment anything model for surface defect segmentation. Knowl.-Based Syst. 353, 117153. https://doi.org/10.1016/j.knosys.2026.117153",
+  "doi": "10.1016/j.knosys.2026.117153",
+  "crossref_status": 200,
+  "cr_title": "Defect SAM Adapter: Dual-path dynamic adapting Segment Anything Model for surface defect segmentation",
+  "cr_year": 2026,
+  "cr_first_author": "Yang",
+  "cr_container": "Knowledge-Based Systems",
+  "cr_volume": "353",
+  "cr_page": "117153",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Zeiser, A., Özcan, B., van Stein, B., Bäck, T., 2023. Evaluation of deep unsupervised anomaly detection methods with a data-centric approach for on-line inspection. Comput. Ind. 146, 103852. https://doi.org/10.1016/j.compind.2023.103852",
+  "doi": "10.1016/j.compind.2023.103852",
+  "crossref_status": 200,
+  "cr_title": "Evaluation of deep unsupervised anomaly detection methods with a data-centric approach for on-line inspection",
+  "cr_year": 2023,
+  "cr_first_author": "Zeiser",
+  "cr_container": "Computers in Industry",
+  "cr_volume": "146",
+  "cr_page": "103852",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Zhang, Z., Zhao, Z., Zhang, X., Sun, C., Chen, X., 2023. Industrial anomaly detection with domain shift: A real-world dataset and masked multi-scale reconstruction. Comput. Ind. 151, 103990. https://doi.org/10.1016/j.compind.2023.103990",
+  "doi": "10.1016/j.compind.2023.103990",
+  "crossref_status": 200,
+  "cr_title": "Industrial anomaly detection with domain shift: A real-world dataset and masked multi-scale reconstruction",
+  "cr_year": 2023,
+  "cr_first_author": "Zhang",
+  "cr_container": "Computers in Industry",
+  "cr_volume": "151",
+  "cr_page": "103990",
+  "title_sim": 1.0
+ },
+ {
+  "ref": "Zou, Y., Jeong, J., Pemula, L., Zhang, D., Dabeer, O., 2022. SPot-the-difference self-supervised pre-training for anomaly detection and segmentation. In: Proc. Eur. Conf. Comput. Vis. (ECCV), Lect. Notes Comput. Sci., Springer, Cham, pp. 392–408. https://doi.org/10.1007/978-3-031-20056-4_23",
+  "doi": "10.1007/978-3-031-20056-4_23",
+  "crossref_status": 200,
+  "cr_title": "SPot-the-Difference Self-supervised Pre-training for Anomaly Detection and Segmentation",
+  "cr_year": 2022,
+  "cr_first_author": "Zou",
+  "cr_container": "Lecture Notes in Computer Science",
+  "cr_volume": null,
+  "cr_page": "392-408",
+  "title_sim": 0.6
+ }
+]

@@ -1,0 +1,2258 @@
+[
+ {
+  "id": "mpdd_bracket_black_hole_000",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "hole",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\hole\\000.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\hole\\000_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_hole_001",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "hole",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\hole\\001.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\hole\\001_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_hole_002",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "hole",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\hole\\002.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\hole\\002_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_hole_003",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "hole",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\hole\\003.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\hole\\003_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_hole_004",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "hole",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\hole\\004.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\hole\\004_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_hole_005",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "hole",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\hole\\005.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\hole\\005_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_hole_006",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "hole",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\hole\\006.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\hole\\006_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_hole_007",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "hole",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\hole\\007.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\hole\\007_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_hole_008",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "hole",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\hole\\008.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\hole\\008_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_hole_009",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "hole",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\hole\\009.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\hole\\009_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_hole_010",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "hole",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\hole\\010.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\hole\\010_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_hole_011",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "hole",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\hole\\011.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\hole\\011_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_000",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\000.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\000_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_001",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\001.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\001_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_002",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\002.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\002_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_003",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\003.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\003_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_004",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\004.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\004_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_005",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\005.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\005_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_006",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\006.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\006_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_007",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\007.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\007_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_008",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\008.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\008_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_009",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\009.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\009_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_010",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\010.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\010_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_011",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\011.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\011_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_012",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\012.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\012_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_013",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\013.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\013_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_014",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\014.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\014_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_015",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\015.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\015_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_016",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\016.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\016_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_017",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\017.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\017_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_018",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\018.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\018_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_019",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\019.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\019_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_020",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\020.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\020_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_021",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\021.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\021_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_022",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\022.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\022_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_023",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\023.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\023_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_024",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\024.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\024_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_025",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\025.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\025_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_026",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\026.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\026_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_027",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\027.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\027_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_028",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\028.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\028_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_029",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\029.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\029_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_030",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\030.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\030_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_031",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\031.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\031_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_032",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\032.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\032_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_033",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\033.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\033_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_black_scratches_034",
+  "suite": "MPDD",
+  "category": "bracket_black",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_black\\test\\scratches\\034.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_black\\ground_truth\\scratches\\034_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_bend_and_parts_mismatch_000",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "bend_and_parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\bend_and_parts_mismatch\\000.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\bend_and_parts_mismatch\\000_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_bend_and_parts_mismatch_001",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "bend_and_parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\bend_and_parts_mismatch\\001.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\bend_and_parts_mismatch\\001_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_bend_and_parts_mismatch_002",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "bend_and_parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\bend_and_parts_mismatch\\002.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\bend_and_parts_mismatch\\002_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_bend_and_parts_mismatch_003",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "bend_and_parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\bend_and_parts_mismatch\\003.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\bend_and_parts_mismatch\\003_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_bend_and_parts_mismatch_004",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "bend_and_parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\bend_and_parts_mismatch\\004.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\bend_and_parts_mismatch\\004_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_bend_and_parts_mismatch_005",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "bend_and_parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\bend_and_parts_mismatch\\005.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\bend_and_parts_mismatch\\005_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_bend_and_parts_mismatch_006",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "bend_and_parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\bend_and_parts_mismatch\\006.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\bend_and_parts_mismatch\\006_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_bend_and_parts_mismatch_007",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "bend_and_parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\bend_and_parts_mismatch\\007.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\bend_and_parts_mismatch\\007_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_bend_and_parts_mismatch_008",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "bend_and_parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\bend_and_parts_mismatch\\008.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\bend_and_parts_mismatch\\008_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_bend_and_parts_mismatch_009",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "bend_and_parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\bend_and_parts_mismatch\\009.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\bend_and_parts_mismatch\\009_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_bend_and_parts_mismatch_010",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "bend_and_parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\bend_and_parts_mismatch\\010.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\bend_and_parts_mismatch\\010_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_bend_and_parts_mismatch_011",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "bend_and_parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\bend_and_parts_mismatch\\011.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\bend_and_parts_mismatch\\011_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_bend_and_parts_mismatch_012",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "bend_and_parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\bend_and_parts_mismatch\\012.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\bend_and_parts_mismatch\\012_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_bend_and_parts_mismatch_013",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "bend_and_parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\bend_and_parts_mismatch\\013.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\bend_and_parts_mismatch\\013_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_bend_and_parts_mismatch_014",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "bend_and_parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\bend_and_parts_mismatch\\014.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\bend_and_parts_mismatch\\014_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_bend_and_parts_mismatch_015",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "bend_and_parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\bend_and_parts_mismatch\\015.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\bend_and_parts_mismatch\\015_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_bend_and_parts_mismatch_016",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "bend_and_parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\bend_and_parts_mismatch\\016.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\bend_and_parts_mismatch\\016_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_000",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\000.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\000_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_001",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\001.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\001_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_002",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\002.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\002_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_003",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\003.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\003_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_004",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\004.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\004_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_005",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\005.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\005_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_006",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\006.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\006_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_007",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\007.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\007_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_008",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\008.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\008_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_009",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\009.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\009_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_010",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\010.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\010_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_011",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\011.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\011_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_012",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\012.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\012_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_013",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\013.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\013_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_014",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\014.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\014_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_015",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\015.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\015_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_016",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\016.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\016_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_017",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\017.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\017_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_018",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\018.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\018_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_019",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\019.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\019_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_020",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\020.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\020_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_021",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\021.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\021_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_022",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\022.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\022_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_023",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\023.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\023_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_024",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\024.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\024_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_025",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\025.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\025_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_026",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\026.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\026_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_027",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\027.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\027_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_028",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\028.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\028_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_029",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\029.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\029_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_030",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\030.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\030_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_031",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\031.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\031_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_032",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\032.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\032_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_brown_parts_mismatch_033",
+  "suite": "MPDD",
+  "category": "bracket_brown",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_brown\\test\\parts_mismatch\\033.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_brown\\ground_truth\\parts_mismatch\\033_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_defective_painting_000",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "defective_painting",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\defective_painting\\000.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\defective_painting\\000_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_defective_painting_001",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "defective_painting",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\defective_painting\\001.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\defective_painting\\001_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_defective_painting_002",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "defective_painting",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\defective_painting\\002.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\defective_painting\\002_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_defective_painting_003",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "defective_painting",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\defective_painting\\003.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\defective_painting\\003_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_defective_painting_004",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "defective_painting",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\defective_painting\\004.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\defective_painting\\004_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_defective_painting_005",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "defective_painting",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\defective_painting\\005.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\defective_painting\\005_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_defective_painting_006",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "defective_painting",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\defective_painting\\006.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\defective_painting\\006_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_defective_painting_007",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "defective_painting",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\defective_painting\\007.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\defective_painting\\007_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_defective_painting_008",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "defective_painting",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\defective_painting\\008.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\defective_painting\\008_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_defective_painting_009",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "defective_painting",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\defective_painting\\009.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\defective_painting\\009_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_defective_painting_010",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "defective_painting",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\defective_painting\\010.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\defective_painting\\010_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_defective_painting_011",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "defective_painting",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\defective_painting\\011.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\defective_painting\\011_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_defective_painting_012",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "defective_painting",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\defective_painting\\012.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\defective_painting\\012_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_scratches_000",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\scratches\\000.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\scratches\\000_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_scratches_001",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\scratches\\001.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\scratches\\001_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_scratches_002",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\scratches\\002.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\scratches\\002_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_scratches_003",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\scratches\\003.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\scratches\\003_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_scratches_004",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\scratches\\004.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\scratches\\004_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_scratches_005",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\scratches\\005.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\scratches\\005_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_scratches_006",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\scratches\\006.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\scratches\\006_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_scratches_007",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\scratches\\007.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\scratches\\007_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_scratches_008",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\scratches\\008.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\scratches\\008_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_scratches_009",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\scratches\\009.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\scratches\\009_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_scratches_010",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\scratches\\010.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\scratches\\010_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_scratches_011",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\scratches\\011.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\scratches\\011_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_scratches_012",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\scratches\\012.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\scratches\\012_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_scratches_013",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\scratches\\013.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\scratches\\013_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_scratches_014",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\scratches\\014.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\scratches\\014_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_scratches_015",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\scratches\\015.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\scratches\\015_mask.png"
+ },
+ {
+  "id": "mpdd_bracket_white_scratches_016",
+  "suite": "MPDD",
+  "category": "bracket_white",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\bracket_white\\test\\scratches\\016.png",
+  "mask_path": "industrial_benchmark\\MPDD\\bracket_white\\ground_truth\\scratches\\016_mask.png"
+ },
+ {
+  "id": "mpdd_connector_parts_mismatch_000",
+  "suite": "MPDD",
+  "category": "connector",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\connector\\test\\parts_mismatch\\000.png",
+  "mask_path": "industrial_benchmark\\MPDD\\connector\\ground_truth\\parts_mismatch\\000_mask.png"
+ },
+ {
+  "id": "mpdd_connector_parts_mismatch_001",
+  "suite": "MPDD",
+  "category": "connector",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\connector\\test\\parts_mismatch\\001.png",
+  "mask_path": "industrial_benchmark\\MPDD\\connector\\ground_truth\\parts_mismatch\\001_mask.png"
+ },
+ {
+  "id": "mpdd_connector_parts_mismatch_002",
+  "suite": "MPDD",
+  "category": "connector",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\connector\\test\\parts_mismatch\\002.png",
+  "mask_path": "industrial_benchmark\\MPDD\\connector\\ground_truth\\parts_mismatch\\002_mask.png"
+ },
+ {
+  "id": "mpdd_connector_parts_mismatch_003",
+  "suite": "MPDD",
+  "category": "connector",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\connector\\test\\parts_mismatch\\003.png",
+  "mask_path": "industrial_benchmark\\MPDD\\connector\\ground_truth\\parts_mismatch\\003_mask.png"
+ },
+ {
+  "id": "mpdd_connector_parts_mismatch_004",
+  "suite": "MPDD",
+  "category": "connector",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\connector\\test\\parts_mismatch\\004.png",
+  "mask_path": "industrial_benchmark\\MPDD\\connector\\ground_truth\\parts_mismatch\\004_mask.png"
+ },
+ {
+  "id": "mpdd_connector_parts_mismatch_005",
+  "suite": "MPDD",
+  "category": "connector",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\connector\\test\\parts_mismatch\\005.png",
+  "mask_path": "industrial_benchmark\\MPDD\\connector\\ground_truth\\parts_mismatch\\005_mask.png"
+ },
+ {
+  "id": "mpdd_connector_parts_mismatch_006",
+  "suite": "MPDD",
+  "category": "connector",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\connector\\test\\parts_mismatch\\006.png",
+  "mask_path": "industrial_benchmark\\MPDD\\connector\\ground_truth\\parts_mismatch\\006_mask.png"
+ },
+ {
+  "id": "mpdd_connector_parts_mismatch_007",
+  "suite": "MPDD",
+  "category": "connector",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\connector\\test\\parts_mismatch\\007.png",
+  "mask_path": "industrial_benchmark\\MPDD\\connector\\ground_truth\\parts_mismatch\\007_mask.png"
+ },
+ {
+  "id": "mpdd_connector_parts_mismatch_008",
+  "suite": "MPDD",
+  "category": "connector",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\connector\\test\\parts_mismatch\\008.png",
+  "mask_path": "industrial_benchmark\\MPDD\\connector\\ground_truth\\parts_mismatch\\008_mask.png"
+ },
+ {
+  "id": "mpdd_connector_parts_mismatch_009",
+  "suite": "MPDD",
+  "category": "connector",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\connector\\test\\parts_mismatch\\009.png",
+  "mask_path": "industrial_benchmark\\MPDD\\connector\\ground_truth\\parts_mismatch\\009_mask.png"
+ },
+ {
+  "id": "mpdd_connector_parts_mismatch_010",
+  "suite": "MPDD",
+  "category": "connector",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\connector\\test\\parts_mismatch\\010.png",
+  "mask_path": "industrial_benchmark\\MPDD\\connector\\ground_truth\\parts_mismatch\\010_mask.png"
+ },
+ {
+  "id": "mpdd_connector_parts_mismatch_011",
+  "suite": "MPDD",
+  "category": "connector",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\connector\\test\\parts_mismatch\\011.png",
+  "mask_path": "industrial_benchmark\\MPDD\\connector\\ground_truth\\parts_mismatch\\011_mask.png"
+ },
+ {
+  "id": "mpdd_connector_parts_mismatch_012",
+  "suite": "MPDD",
+  "category": "connector",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\connector\\test\\parts_mismatch\\012.png",
+  "mask_path": "industrial_benchmark\\MPDD\\connector\\ground_truth\\parts_mismatch\\012_mask.png"
+ },
+ {
+  "id": "mpdd_connector_parts_mismatch_013",
+  "suite": "MPDD",
+  "category": "connector",
+  "defect": "parts_mismatch",
+  "image_path": "industrial_benchmark\\MPDD\\connector\\test\\parts_mismatch\\013.png",
+  "mask_path": "industrial_benchmark\\MPDD\\connector\\ground_truth\\parts_mismatch\\013_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_major_rust_000",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "major_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\major_rust\\000.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\major_rust\\000_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_major_rust_001",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "major_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\major_rust\\001.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\major_rust\\001_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_major_rust_002",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "major_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\major_rust\\002.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\major_rust\\002_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_major_rust_003",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "major_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\major_rust\\003.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\major_rust\\003_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_major_rust_004",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "major_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\major_rust\\004.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\major_rust\\004_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_major_rust_005",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "major_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\major_rust\\005.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\major_rust\\005_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_major_rust_006",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "major_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\major_rust\\006.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\major_rust\\006_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_major_rust_007",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "major_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\major_rust\\007.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\major_rust\\007_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_major_rust_008",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "major_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\major_rust\\008.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\major_rust\\008_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_major_rust_009",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "major_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\major_rust\\009.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\major_rust\\009_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_major_rust_010",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "major_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\major_rust\\010.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\major_rust\\010_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_major_rust_011",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "major_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\major_rust\\011.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\major_rust\\011_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_major_rust_012",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "major_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\major_rust\\012.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\major_rust\\012_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_major_rust_013",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "major_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\major_rust\\013.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\major_rust\\013_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_000",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\000.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\000_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_001",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\001.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\001_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_002",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\002.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\002_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_003",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\003.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\003_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_004",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\004.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\004_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_005",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\005.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\005_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_006",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\006.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\006_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_007",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\007.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\007_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_008",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\008.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\008_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_009",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\009.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\009_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_010",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\010.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\010_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_011",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\011.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\011_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_012",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\012.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\012_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_013",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\013.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\013_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_014",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\014.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\014_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_015",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\015.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\015_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_016",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\016.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\016_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_017",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\017.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\017_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_018",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\018.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\018_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_019",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\019.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\019_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_020",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\020.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\020_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_021",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\021.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\021_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_022",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\022.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\022_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_023",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\023.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\023_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_024",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\024.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\024_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_025",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\025.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\025_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_026",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\026.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\026_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_027",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\027.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\027_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_028",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\028.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\028_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_029",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\029.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\029_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_030",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\030.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\030_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_031",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\031.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\031_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_032",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\032.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\032_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_scratches_033",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "scratches",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\scratches\\033.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\scratches\\033_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_000",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\000.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\000_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_001",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\001.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\001_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_002",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\002.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\002_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_003",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\003.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\003_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_004",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\004.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\004_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_005",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\005.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\005_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_006",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\006.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\006_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_007",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\007.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\007_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_008",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\008.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\008_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_009",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\009.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\009_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_010",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\010.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\010_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_011",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\011.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\011_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_012",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\012.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\012_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_013",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\013.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\013_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_014",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\014.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\014_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_015",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\015.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\015_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_016",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\016.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\016_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_017",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\017.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\017_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_018",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\018.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\018_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_019",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\019.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\019_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_020",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\020.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\020_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_021",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\021.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\021_mask.png"
+ },
+ {
+  "id": "mpdd_metal_plate_total_rust_022",
+  "suite": "MPDD",
+  "category": "metal_plate",
+  "defect": "total_rust",
+  "image_path": "industrial_benchmark\\MPDD\\metal_plate\\test\\total_rust\\022.png",
+  "mask_path": "industrial_benchmark\\MPDD\\metal_plate\\ground_truth\\total_rust\\022_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_000",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\000.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\000_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_001",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\001.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\001_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_002",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\002.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\002_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_003",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\003.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\003_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_004",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\004.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\004_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_005",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\005.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\005_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_006",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\006.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\006_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_007",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\007.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\007_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_008",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\008.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\008_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_009",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\009.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\009_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_010",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\010.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\010_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_011",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\011.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\011_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_012",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\012.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\012_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_013",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\013.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\013_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_014",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\014.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\014_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_015",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\015.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\015_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_016",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\016.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\016_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_017",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\017.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\017_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_018",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\018.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\018_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_019",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\019.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\019_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_020",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\020.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\020_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_021",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\021.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\021_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_022",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\022.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\022_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_023",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\023.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\023_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_024",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\024.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\024_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_025",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\025.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\025_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_026",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\026.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\026_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_027",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\027.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\027_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_028",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\028.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\028_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_029",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\029.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\029_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_030",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\030.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\030_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_031",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\031.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\031_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_032",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\032.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\032_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_033",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\033.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\033_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_034",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\034.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\034_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_035",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\035.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\035_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_036",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\036.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\036_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_037",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\037.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\037_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_038",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\038.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\038_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_039",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\039.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\039_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_040",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\040.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\040_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_041",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\041.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\041_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_042",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\042.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\042_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_043",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\043.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\043_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_044",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\044.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\044_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_045",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\045.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\045_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_046",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\046.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\046_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_047",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\047.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\047_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_048",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\048.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\048_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_049",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\049.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\049_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_050",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\050.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\050_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_051",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\051.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\051_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_052",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\052.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\052_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_053",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\053.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\053_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_054",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\054.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\054_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_055",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\055.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\055_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_056",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\056.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\056_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_057",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\057.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\057_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_058",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\058.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\058_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_059",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\059.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\059_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_060",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\060.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\060_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_061",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\061.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\061_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_062",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\062.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\062_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_063",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\063.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\063_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_064",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\064.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\064_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_065",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\065.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\065_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_066",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\066.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\066_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_067",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\067.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\067_mask.png"
+ },
+ {
+  "id": "mpdd_tubes_anomalous_068",
+  "suite": "MPDD",
+  "category": "tubes",
+  "defect": "anomalous",
+  "image_path": "industrial_benchmark\\MPDD\\tubes\\test\\anomalous\\068.png",
+  "mask_path": "industrial_benchmark\\MPDD\\tubes\\ground_truth\\anomalous\\068_mask.png"
+ }
+]

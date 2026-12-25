@@ -1,0 +1,8 @@
+{
+ "vit_b": {
+  "median_ms_per_mask_batched": 79.459
+ },
+ "resnet101": {
+  "median_ms_per_mask_batched": 43.257
+ }
+}

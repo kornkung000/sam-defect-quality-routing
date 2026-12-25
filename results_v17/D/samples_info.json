@@ -1,0 +1,34 @@
+{
+ "MPDD": {
+  "root": "industrial_benchmark\\MPDD",
+  "n_images": 282,
+  "n_missing_mask": 0,
+  "n_empty_mask": 0,
+  "missing_examples": [],
+  "per_category": {
+   "bracket_black": 47,
+   "bracket_brown": 51,
+   "bracket_white": 30,
+   "connector": 14,
+   "metal_plate": 71,
+   "tubes": 69
+  }
+ },
+ "MVTec_AD_2": {
+  "root": "industrial_benchmark\\mvtec_ad_2",
+  "n_images": 705,
+  "n_missing_mask": 0,
+  "n_empty_mask": 0,
+  "missing_examples": [],
+  "per_category": {
+   "can": 90,
+   "fabric": 90,
+   "fruit_jelly": 60,
+   "rice": 90,
+   "sheet_metal": 90,
+   "vial": 105,
+   "wallplugs": 90,
+   "walnuts": 90
+  }
+ }
+}

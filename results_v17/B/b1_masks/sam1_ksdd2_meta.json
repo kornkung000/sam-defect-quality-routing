@@ -1,0 +1,14 @@
+{
+ "model": "sam1",
+ "part": "ksdd2",
+ "n_rows": 1536,
+ "n_stored": 1536,
+ "max_abs_diff": 4.999999999588667e-07,
+ "n_over_tol": 0,
+ "tol": 0.0001,
+ "sec": 115.9,
+ "stored_source": "results_v12\\sam1_metaseg\\sam1_metaseg_ksdd2.csv",
+ "stored_column": "sam1_iou_full",
+ "max_images": 0,
+ "suites": null
+}

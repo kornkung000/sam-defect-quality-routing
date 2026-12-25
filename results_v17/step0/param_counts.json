@@ -1,0 +1,7 @@
+{
+ "source": "sum of parameter numel of Ultralytics SAM models (CPU)",
+ "params": {
+  "models/sam2.1_s.pt": 46060354,
+  "models/sam2.1_l.pt": 224446642
+ }
+}

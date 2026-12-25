@@ -1,0 +1,122 @@
+{
+ "created_utc": "2026-12-22T15:45:32+00:00",
+ "script": "scripts/v17_expD_lock.py",
+ "training_data": {
+  "file": "results_v10\\tiers\\tiers_main.csv",
+  "sha256": "4c837d26c4627f4fe67c2cfd432189a43964b24a4314d32f6068cc41a610b0c5",
+  "rows": 14948,
+  "datasets": [
+   "MVTec_AD",
+   "Magnetic_Tile",
+   "VisA"
+  ],
+  "conditions": [
+   "jitter",
+   "pad10",
+   "pad30",
+   "pad50"
+  ]
+ },
+ "gbdt": {
+  "max_iter": 200,
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 15,
+  "min_samples_leaf": 20,
+  "l2_regularization": 1.0,
+  "random_state": 0
+ },
+ "feature_sets": {
+  "T1L": [
+   "fill_box",
+   "inside_frac",
+   "area_img_frac",
+   "n_cc",
+   "solidity",
+   "conf",
+   "stability"
+  ],
+  "T1L_noArea": [
+   "fill_box",
+   "inside_frac",
+   "n_cc",
+   "solidity",
+   "conf",
+   "stability"
+  ]
+ },
+ "files_sha256": {
+  "sam_T1L.pkl": "16df03437d40f2606b83db8093b93114fda18a44c6d85081e148aad64fc1680f",
+  "sam_T1L_noArea.pkl": "6353aee1d48914fccec5a55743968af56965f464ced07657a94b0857bd1cfac4",
+  "hq_T1L.pkl": "f900f1757afc0f467e69a8e7050bbc510ddcaeb3e4cf1120924b0b7f9b8267d6",
+  "hq_T1L_noArea.pkl": "c2da11f51b3ff26e476756e4bbed97d5b8b51931e78740f1f3770d0d5c2a5fa6"
+ },
+ "prediction_fingerprints": {
+  "sam_T1L.pkl": {
+   "rows": "first 200 rows of tiers_main (after dedup), imputed",
+   "sha256_of_rounded_probs": "d38418f9cc5e13607f51b35f990bd69e556da80c6ba2cf35c20db0c274bdcf0c",
+   "n_train": 14948,
+   "train_error_rate": 0.623361,
+   "n_missing_imputed": 0
+  },
+  "sam_T1L_noArea.pkl": {
+   "rows": "first 200 rows of tiers_main (after dedup), imputed",
+   "sha256_of_rounded_probs": "0abb7a2c40342720057487c418f9e049b40f2c60c23a06dad59e05d9206226a3",
+   "n_train": 14948,
+   "train_error_rate": 0.623361,
+   "n_missing_imputed": 0
+  },
+  "hq_T1L.pkl": {
+   "rows": "first 200 rows of tiers_main (after dedup), imputed",
+   "sha256_of_rounded_probs": "467ac6ebefbaf88b02ef8a4267e542923e6dc9300672c18da1cf3c2a7d0fbc95",
+   "n_train": 14948,
+   "train_error_rate": 0.475983,
+   "n_missing_imputed": 58
+  },
+  "hq_T1L_noArea.pkl": {
+   "rows": "first 200 rows of tiers_main (after dedup), imputed",
+   "sha256_of_rounded_probs": "ffc57477b93c7c5d46d6dfee53ca734f3d05e7fb118cd8455162308296aba5e6",
+   "n_train": 14948,
+   "train_error_rate": 0.475983,
+   "n_missing_imputed": 58
+  }
+ },
+ "rules": {
+  "data": "MPDD (test, defective images with pixel masks) and MVTec AD 2 (test_public, defective images with masks); every GT region gets the four box conditions pad10/pad30/pad50/jitter from s1.make_boxes with seed text '2026:<id>:<condition>'",
+  "masks_and_features": "SAM 2.1-S (vt.sam2_one, BGR) and HQ-SAM (vt.hq_one, RGB), box prompt, single mask; features by v10_setting_b_hitl.t1light_features (discrete raster solidity), identical to tiers_main (checked by --selftest of scripts/v17_expD_test.py before the run)",
+  "label": "iou_full < 0.5 against the region GT",
+  "imputation_for_routers": "missing feature values (stability of empty masks) replaced by the stored training median",
+  "baselines": {
+   "native": "risk = -conf",
+   "stability": "risk = -stability with NaN (empty mask) set to 0, as stated in Section 3.1; the variant that drops NaN rows is reported as a sensitivity analysis"
+  },
+  "metrics": "AUROC, AUPRC, escape@30 (share of erroneous masks among the 70 % lowest-risk masks, tie-break rng(0) 1e-9), ECE (10 equal-width bins), Brier",
+  "hypotheses": {
+   "H-D1": "T1L_noArea AUROC > native and > stability",
+   "H-D2": "T1L AUROC > native and > stability",
+   "ci": "image-cluster bootstrap of the AUROC difference, 10,000 replicates, seed 2026; per dataset and model; every result reported whatever the outcome"
+  },
+  "recalibration": {
+   "n_local": [
+    10,
+    20,
+    50
+   ],
+   "draws": 200,
+   "draw_seeds": "0..199",
+   "unit": "masks drawn at random without replacement within one dataset x model",
+   "method": "Platt: sklearn LogisticRegression(C=1.0, lbfgs) on logit(clip(p, 1e-6, 1 - 1e-6)) of the locked T1-L (and T1L_noArea) probability",
+   "evaluation": "ECE and Brier on the remaining masks, raw vs recalibrated on the same masks; mean and 2.5/97.5 percentiles over the 200 draws",
+   "single_class_draw": "Platt cannot be fitted: the raw probability is kept for that draw and the number of such draws is reported",
+   "isotonic": "not used"
+  },
+  "one_shot": "the test is run once; any later change of a locked model or rule is reported as a deviation"
+ },
+ "plan_section_verbatim": "## Experiment D — confirmation on new data (one-shot)\n\n**Candidate datasets (pixel masks, not used so far). Please choose 2–3.**\n\n| Dataset | Content | Masks | Licence | Notes |\n|---|---|---|---|---|\n| MPDD (Jezek et al., ICUMT 2021) | 6 types of metal parts, varied pose and lighting, ~1,300 images | pixel-precise | CC BY-NC-SA 4.0 (per anomalib docs; check the original download page) | Closest to an industrial line; recommended |\n| MVTec AD 2 (Heckler-Kram et al., IJCV 2026) | 8 objects, harder lighting, transparent and overlapping parts | pixel-precise for `test_public` only | CC BY-NC-SA 4.0 | Same producer as MVTec AD, new objects; only the public test split can be used |\n| VISION Datasets (Bai et al., 2023) | 14 industrial sets (castings, PCB, cables, screws, …) | polygons drawn from box labels | annotations CC BY-NC 4.0; images under each source's Roboflow licence | Largest and most varied; licence must be checked per source; polygons are coarser |\n\nRecommendation: MPDD + MVTec AD 2 (`test_public`). All three are non-commercial, which is acceptable for research.\n\n**Lock before looking.** Before any mask of the new data is generated: train T1-L and T1-L without area on all\nthree main datasets (GBDT, V16 hyperparameters; one model per segmentation model), save the model files, write their\nSHA-256 hashes, the feature list and this section into `results_v17/D_lock/LOCK.json`, and copy the hashes into\nRESULTS_SUMMARY.md. The test is run once; a later change to the model is reported as a deviation.\n\n**Primary hypothesis.** H-D1: T1-L without area has AUROC > native score and > stability on the new data\n(image-cluster bootstrap CI of the difference). H-D2: same for T1-L. Both reported whatever the outcome.\n\n**Recalibration.** n = 10, 20, 50 locally labelled masks drawn at random (200 repetitions per n, seeds 0–199); Platt\nscaling of the T1-L logit fitted on these masks only; ECE and Brier on the remaining masks; mean and 95% interval over\nthe 200 draws. AUROC is unchanged by a monotone recalibration and is reported for completeness. Fixed in advance:\nPlatt only (isotonic is not used for n ≤ 50).",
+ "env": {
+  "python": "3.14.6",
+  "sklearn": "1.9.1",
+  "numpy": "2.5.3",
+  "pandas": "3.1.2"
+ },
+ "new_data_seen_before_lock": "none: MPDD and MVTec AD 2 were not downloaded when this lock was created"
+}

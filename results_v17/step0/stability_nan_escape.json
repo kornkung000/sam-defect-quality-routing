@@ -1,0 +1,30 @@
+{
+ "hq/MVTec_AD": {
+  "n_nan": 5,
+  "auroc_dropped": 0.7906,
+  "auroc_nan0": 0.791,
+  "escape30_pct_dropped": 31.28,
+  "escape30_pct_nan0": 31.28
+ },
+ "hq/Magnetic_Tile": {
+  "n_nan": 27,
+  "auroc_dropped": 0.8704,
+  "auroc_nan0": 0.8753,
+  "escape30_pct_dropped": 23.17,
+  "escape30_pct_nan0": 23.55
+ },
+ "hq/VisA": {
+  "n_nan": 26,
+  "auroc_dropped": 0.7447,
+  "auroc_nan0": 0.7466,
+  "escape30_pct_dropped": 38.68,
+  "escape30_pct_nan0": 38.74
+ },
+ "hq/KSDD2": {
+  "n_nan": 7,
+  "auroc_dropped": 0.85,
+  "auroc_nan0": 0.852,
+  "escape30_pct_dropped": 16.82,
+  "escape30_pct_nan0": 17.02
+ }
+}

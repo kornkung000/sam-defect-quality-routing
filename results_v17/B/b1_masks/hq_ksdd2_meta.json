@@ -1,0 +1,14 @@
+{
+ "model": "hq",
+ "part": "ksdd2",
+ "n_rows": 1536,
+ "n_stored": 1536,
+ "max_abs_diff": 0.0,
+ "n_over_tol": 0,
+ "tol": 0.0001,
+ "sec": 97.3,
+ "stored_source": "results_v10\\tiers\\tiers_ksdd2.csv",
+ "stored_column": "hq_iou_full",
+ "max_images": 0,
+ "suites": null
+}

@@ -1,0 +1,24 @@
+{
+ "n_images": 6,
+ "n_rows": 28,
+ "n_rows_expected": 28,
+ "max_abs_diff": {
+  "sam_fill_box": 0.0,
+  "sam_inside_frac": 0.0,
+  "sam_area_img_frac": 0.0,
+  "sam_n_cc": 0.0,
+  "sam_solidity": 0.0,
+  "sam_conf": 0.0,
+  "sam_stability": 0.0,
+  "sam_iou_full": 0.0,
+  "hq_fill_box": 0.0,
+  "hq_inside_frac": 0.0,
+  "hq_area_img_frac": 0.0,
+  "hq_n_cc": 0.0,
+  "hq_solidity": 0.0,
+  "hq_conf": 0.0,
+  "hq_stability": 0.0,
+  "hq_iou_full": 0.0
+ },
+ "pass": true
+}

@@ -1,0 +1,47 @@
+{
+ "splits": [
+  101,
+  102,
+  103,
+  104,
+  105
+ ],
+ "train_seeds": [
+  0,
+  1,
+  2
+ ],
+ "arms": [
+  "nonempty_b0",
+  "rand_b30",
+  "conf_b30",
+  "stab_b30",
+  "detconf_b30",
+  "joint_b30",
+  "t1l_b30",
+  "gt100"
+ ],
+ "models": [
+  "hq",
+  "sam"
+ ],
+ "epochs": 30,
+ "det_epochs": 60,
+ "imgsz": 512,
+ "budget": 0.3,
+ "random_draw_seed": "split_seed*100 + training_seed",
+ "router": "VisA-only T1-L GBDT (V16)",
+ "image_risk": "max over regions",
+ "tie_break": "image id",
+ "plan": "results_v17/ANALYSIS_PLAN.md (approved 2026-12-22)",
+ "env": {
+  "python": "3.14.6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "ultralytics": "8.4.182",
+  "sklearn": "1.9.1",
+  "numpy": "2.5.3"
+ }
+}

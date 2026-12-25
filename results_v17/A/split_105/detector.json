@@ -1,0 +1,16 @@
+{
+ "weights": "results_v17\\A\\split_105\\runs\\seed_detector\\weights\\best.pt",
+ "epochs": 60,
+ "seed": 0,
+ "train_sec": 163.2,
+ "env": {
+  "python": "3.14.6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "ultralytics": "8.4.182",
+  "sklearn": "1.9.1",
+  "numpy": "2.5.3"
+ }
+}

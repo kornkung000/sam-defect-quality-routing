@@ -1,0 +1,3 @@
+train_sec,seg_map50,seg_map50_95,box_map50,arm,seed,n_train,n_pool
+227.8,0.2773,0.142,0.3459,sam_nonempty_b0,0,367,260
+223.7,0.4138,0.2074,0.4539,sam_t1l_b30,0,367,260
